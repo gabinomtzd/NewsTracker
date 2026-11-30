@@ -184,6 +184,7 @@
   ],
   "uv": 2,
   "vistos": [
+   "https://www.state.gov/releases/office-of-the-spokesman/2026/11/secretary-rubios-travel-to-belgium",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/11/mauritania-national-day-2",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/11/albania-independence-day-2",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/11/suriname-national-day-2",
@@ -399,6 +400,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796049058951,
+    "t": "First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence",
+    "ts": 1796047200000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/"
+   },
+   {
     "det": 1795655152711,
     "t": "President Trump Unleashes Whole-of-Government Effort to Protect America’s Critical Infrastructure",
     "ts": 1795653539000,
@@ -571,16 +578,11 @@
     "t": "Quad Leaders’ Summit Joint Press Release",
     "ts": 1794928856000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release/"
-   },
-   {
-    "det": 1794920461112,
-    "t": "Joint Statement on an Agreement Between the United States of America and the Kingdom of Thailand on Reciprocal Trade",
-    "ts": 1794919407000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-kingdom-of-thailand-on-reciprocal-trade/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence",
    "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure",
    "https://www.whitehouse.gov/releases/2026/11/trump-administrations-whole-of-government-effort-safely-neutralizes-obama-era-explosives-threat-in-iowa",
    "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026",
