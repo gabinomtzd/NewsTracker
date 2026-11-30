@@ -1,6 +1,6 @@
 {
  "17697cdd26": {
-  "fallos": 1,
+  "fallos": 0,
   "nombre": "USDA - Latest News",
   "ultimas": [
    {
@@ -401,6 +401,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796064358830,
+    "t": "Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data",
+    "ts": 1796063620000,
+    "u": "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/"
+   },
+   {
     "det": null,
     "t": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
     "ts": 1796060059000,
@@ -573,16 +579,11 @@
     "t": "“No Indication of a Cyberattack”: DNI Clayton and Secretary Rubio on Recent Tech Outages",
     "ts": 1795016603000,
     "u": "https://www.whitehouse.gov/releases/2026/11/no-indication-of-a-cyberattack-dni-clayton-and-secretary-rubio-on-recent-tech-outages/"
-   },
-   {
-    "det": 1794957358620,
-    "t": "Presidential Message on American Education Week",
-    "ts": 1794956200000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-american-education-week-ddcb/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data",
    "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house",
    "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence",
    "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure",
