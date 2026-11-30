@@ -251,6 +251,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1796070660486,
+    "t": "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0700/"
+   },
+   {
     "det": 1795457758958,
     "t": "Operation Economic Outcast Disrupts Iran’s Global Shadow Banking Networks",
     "ts": null,
@@ -373,6 +379,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "sb0700",
    "sb0699",
    "sb0698",
    "sb0697",
@@ -681,6 +688,12 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1796070658367,
+    "t": "Nominations Sent to the Senate",
+    "ts": 1796070463000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/"
+   },
+   {
     "det": 1795617055022,
     "t": "Thanksgiving Day, 2026",
     "ts": 1795617000000,
@@ -853,16 +866,11 @@
     "t": "Streamlining Access to Government Services Through America.gov",
     "ts": 1790693454000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/09/streamlining-access-to-government-services-through-america-gov/"
-   },
-   {
-    "det": null,
-    "t": "Nominations Sent to the Senate",
-    "ts": 1790625568000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/09/nominations-sent-to-the-senate-e1fc/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060",
    "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026",
    "https://www.whitehouse.gov/presidential-actions/2026/11/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes",
    "https://www.whitehouse.gov/presidential-actions/2026/11/national-adoption-month-2026",
