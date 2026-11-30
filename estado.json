@@ -401,12 +401,6 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
-    "det": 1796060757344,
-    "t": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
-    "ts": 1796060059000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/"
-   },
-   {
     "det": 1796049058951,
     "t": "First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence",
     "ts": 1796047200000,
@@ -579,11 +573,16 @@
     "t": "Presidential Message on American Education Week",
     "ts": 1794956200000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-american-education-week-ddcb/"
+   },
+   {
+    "det": null,
+    "t": "Quad Leaders’ Summit Joint Press Release",
+    "ts": 1794928856000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release/"
    }
   ],
   "uv": 3,
   "vistos": [
-   "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house",
    "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence",
    "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure",
    "https://www.whitehouse.gov/releases/2026/11/trump-administrations-whole-of-government-effort-safely-neutralizes-obama-era-explosives-threat-in-iowa",
@@ -614,6 +613,7 @@
    "https://www.whitehouse.gov/releases/2026/11/no-indication-of-a-cyberattack-dni-clayton-and-secretary-rubio-on-recent-tech-outages",
    "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-american-education-week-ddcb",
    "https://www.whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release",
+   "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house",
    "https://www.whitehouse.gov/briefings-statements/2026/11/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-kingdom-of-thailand-on-reciprocal-trade",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-a864",
    "https://www.whitehouse.gov/releases/2026/11/president-trumps-immigration-policies-are-saving-american-lives",
