@@ -310,7 +310,7 @@
   ]
  },
  "553eeb61b1": {
-  "fallos": 3,
+  "fallos": 4,
   "nombre": "INEGI - Comunicados de prensa",
   "vistos": []
  },
@@ -473,9 +473,76 @@
   ]
  },
  "822c5b1db9": {
-  "fallos": 3,
+  "fallos": 0,
   "nombre": "SENASICA - Comunicados",
-  "vistos": []
+  "ultimas": [
+   {
+    "det": null,
+    "t": "México restablece exportación ganadera desde Nogales, Sonora",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/restablece-exportacion-ganadera-desde-nogales-sonora?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Atendemos casos de influenza aviar AH5N1 en parque de Aguascalientes",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/atendemos-casos-de-influenza-aviar-ah5n1-en-parque-de-aguascalientes?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Reforzamos sanidad del aguacate con más puntos de verificación en Michoacán",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/reforzamos-sanidad-del-aguacate-con-mas-puntos-de-verificacion-en-michoacan?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Reforzamos medidas sanitarias para garantizar ausencia de barrenadores del aguacate en Michoacán",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/reforzamos-medidas-sanitarias-para-garantizar-ausencia-de-barrenadores-del-aguacate-en-michoacan?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Vacunación estratégica contra influenza aviar AH5N1 en 8 municipios de Yucatán",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/vacunacion-estrategica-contra-influenza-aviar-ah5n1-en-8-municipios-de-yucatan?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Múgica, Michoacán, zona de baja prevalencia de mosca de la fruta",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/mugica-michoacan-zona-de-baja-prevalencia-de-mosca-de-la-fruta?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Alerta de comercialización de antiparasitario para perros",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/alerta-de-comercializacion-de-antiparasitario-para-perros?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Exporta México más de 108 mil cabezas de ganado a Estados Unidos",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/exporta-mexico-mas-de-108-mil-cabezas-de-ganado-a-estados-unidos?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "México, libre de tres principales enfermedades de la trucha y la carpa",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/mexico-libre-de-tres-principales-enfermedades-de-la-trucha-y-la-carpa?idiom=es"
+   }
+  ],
+  "uv": 3,
+  "vistos": [
+   "restablece-exportacion-ganadera-desde-nogales-sonora",
+   "atendemos-casos-de-influenza-aviar-ah5n1-en-parque-de-aguascalientes",
+   "reforzamos-sanidad-del-aguacate-con-mas-puntos-de-verificacion-en-michoacan",
+   "reforzamos-medidas-sanitarias-para-garantizar-ausencia-de-barrenadores-del-aguacate-en-michoacan",
+   "vacunacion-estrategica-contra-influenza-aviar-ah5n1-en-8-municipios-de-yucatan",
+   "mugica-michoacan-zona-de-baja-prevalencia-de-mosca-de-la-fruta",
+   "alerta-de-comercializacion-de-antiparasitario-para-perros",
+   "exporta-mexico-mas-de-108-mil-cabezas-de-ganado-a-estados-unidos",
+   "mexico-libre-de-tres-principales-enfermedades-de-la-trucha-y-la-carpa"
+  ]
  },
  "8e475f20a0": {
   "fallos": 0,
