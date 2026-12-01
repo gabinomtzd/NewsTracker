@@ -17,12 +17,6 @@
     "url": "https://www.state.gov/rss-feed/press-releases/feed/"
   },
   {
-    "nombre": "USDA - Latest News",
-    "tipo": "rss",
-    "url": "https://www.usda.gov/rss/latest-releases.xml",
-    "solo_github": true
-  },
-  {
     "nombre": "USTR - Press Releases",
     "tipo": "html",
     "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
