@@ -471,6 +471,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796146261723,
+    "t": "President Trump’s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again",
+    "ts": 1796144944000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/"
+   },
+   {
     "det": 1796143559764,
     "t": "Trump Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start",
     "ts": 1796142615000,
@@ -643,16 +649,11 @@
     "t": "Presidential Message on National Rural Health Day",
     "ts": 1795125600000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-national-rural-health-day/"
-   },
-   {
-    "det": 1795117562055,
-    "t": "ICYMI: President Trump Talks China, Iran, Super Intelligence, and the Path Ahead in Exclusive Interview from Shenzhen",
-    "ts": 1795116020000,
-    "u": "https://www.whitehouse.gov/releases/2026/11/icymi-president-trump-talks-china-iran-super-intelligence-and-the-path-ahead-in-exclusive-interview-from-shenzhen/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again",
    "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060",
