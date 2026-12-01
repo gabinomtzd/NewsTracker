@@ -471,6 +471,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796143559764,
+    "t": "Trump Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start",
+    "ts": 1796142615000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/"
+   },
+   {
     "det": null,
     "t": "Nominations Sent to the Senate",
     "ts": 1796090008000,
@@ -643,16 +649,11 @@
     "t": "ICYMI: President Trump Talks China, Iran, Super Intelligence, and the Path Ahead in Exclusive Interview from Shenzhen",
     "ts": 1795116020000,
     "u": "https://www.whitehouse.gov/releases/2026/11/icymi-president-trump-talks-china-iran-super-intelligence-and-the-path-ahead-in-exclusive-interview-from-shenzhen/"
-   },
-   {
-    "det": 1795098657039,
-    "t": "U.S.-Russia-China Heads of State Declaration toward Peace",
-    "ts": 1795096384000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060",
    "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data",
