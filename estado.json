@@ -749,6 +749,12 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1796090157089,
+    "t": "Nominations Sent to the Senate",
+    "ts": 1796090008000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/"
+   },
+   {
     "det": 1796070658367,
     "t": "Nominations Sent to the Senate",
     "ts": 1796070463000,
@@ -921,16 +927,11 @@
     "t": "Inaugurating The Era Of Super Intelligence",
     "ts": 1790716645000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/"
-   },
-   {
-    "det": null,
-    "t": "Streamlining Access to Government Services Through America.gov",
-    "ts": 1790693454000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/09/streamlining-access-to-government-services-through-america-gov/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060",
    "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026",
    "https://www.whitehouse.gov/presidential-actions/2026/11/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes",
