@@ -37,7 +37,8 @@
     "url": "https://www.gob.mx/se/archivo/prensa",
     "patron_enlace": "/se/prensa/[^/?#]+",
     "id_regex": "/se/prensa/([^/?#]+)",
-    "bandera": "🇲🇽"
+    "bandera": "🇲🇽",
+    "solo_github": true
   },
   {
     "nombre": "SENASICA - Comunicados",
