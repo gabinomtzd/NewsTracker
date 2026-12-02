@@ -552,6 +552,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796187657413,
+    "t": "“Most Significant Bipartisan Victory in Decades”: Congress Sends Landmark Permitting Reform to President Trump’s Desk",
+    "ts": 1796185708000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/"
+   },
+   {
     "det": 1796146261723,
     "t": "President Trump’s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again",
     "ts": 1796144944000,
@@ -724,16 +730,11 @@
     "t": "NATIONAL RURAL HEALTH DAY: President Trump Delivers Largest Rural Health Investment in History",
     "ts": 1795140759000,
     "u": "https://www.whitehouse.gov/releases/2026/11/national-rural-health-day-president-trump-delivers-largest-rural-health-investment-in-history/"
-   },
-   {
-    "det": 1795185054367,
-    "t": "Presidential Message on National Rural Health Day",
-    "ts": 1795125600000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-national-rural-health-day/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk",
    "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again",
    "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999",
