@@ -324,6 +324,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1796225457441,
+    "t": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0702/"
+   },
+   {
     "det": 1796209263763,
     "t": "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
     "ts": null,
@@ -458,6 +464,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "sb0702",
    "sb0701",
    "sb0700",
    "sb0699",
