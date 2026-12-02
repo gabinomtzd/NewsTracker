@@ -47,12 +47,5 @@
     "url": "https://www.gob.mx/senasica/archivo/articulos?idiom=es&filter_origin=archive",
     "patron_enlace": "/senasica/(es/)?(articulos|prensa)/[^/?#]+",
     "id_regex": "/senasica/(?:es/)?(?:articulos|prensa)/([^/?#]+)"
-  },
-  {
-    "nombre": "INEGI - Comunicados de prensa",
-    "tipo": "rss",
-    "bandera": "🇲🇽",
-    "solo_github": true,
-    "url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
   }
 ]
