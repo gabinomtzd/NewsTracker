@@ -244,6 +244,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-and-nato-secretary-general-mark-rutte-after-their-meeting-2",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-arab-emirates-national-day-2",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-norway-foreign-minister-eide",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/an-important-step-toward-accountability-in-lebanon",
@@ -322,6 +323,12 @@
   "fallos": 0,
   "nombre": "Treasury - Press Releases",
   "ultimas": [
+   {
+    "det": 1796209263763,
+    "t": "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0701/"
+   },
    {
     "det": 1796070660486,
     "t": "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
@@ -451,6 +458,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "sb0701",
    "sb0700",
    "sb0699",
    "sb0698",
