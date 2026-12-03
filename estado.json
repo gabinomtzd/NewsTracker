@@ -332,6 +332,12 @@
     "u": "https://home.treasury.gov/news/press-releases/sb0703/"
    },
    {
+    "det": 1796225457441,
+    "t": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0702/"
+   },
+   {
     "det": 1796209263763,
     "t": "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
     "ts": null,
@@ -384,12 +390,6 @@
     "t": "Treasury International Capital Data for September",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0693/"
-   },
-   {
-    "det": 1796225457441,
-    "t": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0702/"
    },
    {
     "det": 1795024858466,
@@ -473,6 +473,7 @@
   "uv": 3,
   "vistos": [
    "sb0703",
+   "sb0702",
    "sb0701",
    "sb0700",
    "sb0699",
@@ -482,7 +483,6 @@
    "sb0695",
    "sb0694",
    "sb0693",
-   "sb0702",
    "sb0692",
    "sb0691",
    "sb0690",
