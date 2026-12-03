@@ -505,6 +505,12 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1796326561275,
+    "t": "Apoyo científico contra el gusano barrenador",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/apoyo-cientifico-contra-el-gusano-barrenador?idiom=es"
+   },
+   {
     "det": null,
     "t": "México restablece exportación ganadera desde Nogales, Sonora",
     "ts": null,
@@ -561,6 +567,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "apoyo-cientifico-contra-el-gusano-barrenador",
    "restablece-exportacion-ganadera-desde-nogales-sonora",
    "atendemos-casos-de-influenza-aviar-ah5n1-en-parque-de-aguascalientes",
    "reforzamos-sanidad-del-aguacate-con-mas-puntos-de-verificacion-en-michoacan",
