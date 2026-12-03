@@ -584,6 +584,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796330156820,
+    "t": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
+    "ts": 1796329050000,
+    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"
+   },
+   {
     "det": 1796329864231,
     "t": "Congressional Bill H.R. 2347 Signed into Law",
     "ts": 1796328541000,
@@ -756,16 +762,11 @@
     "t": "NATIONAL ADOPTION MONTH, 2026",
     "ts": 1795228298000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/11/national-adoption-month-2026/"
-   },
-   {
-    "det": 1795229456085,
-    "t": "PROTECTING THE EXECUTIVE’S PRIVILEGES AND ENHANCING EFFICIENCIES IN FEDERAL CONTRACTING",
-    "ts": 1795228265000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/11/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law",
    "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine",
