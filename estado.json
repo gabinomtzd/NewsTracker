@@ -873,6 +873,12 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1796329556612,
+    "t": "Nominations Sent to the Senate",
+    "ts": 1796329440000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/"
+   },
+   {
     "det": 1796090157089,
     "t": "Nominations Sent to the Senate",
     "ts": 1796090008000,
@@ -1045,16 +1051,11 @@
     "t": "Eliminating Disease-Carrying Pests And Restoring Enjoyment Of The Great Outdoors",
     "ts": 1790717028000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/09/eliminating-disease-carrying-pests-and-restoring-enjoyment-of-the-great-outdoors/"
-   },
-   {
-    "det": null,
-    "t": "Inaugurating The Era Of Super Intelligence",
-    "ts": 1790716645000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060",
    "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026",
