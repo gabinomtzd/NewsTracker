@@ -584,6 +584,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796330470122,
+    "t": "Nominations Sent to the Senate",
+    "ts": 1796329440000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/"
+   },
+   {
     "det": 1796330156820,
     "t": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
     "ts": 1796329050000,
@@ -756,16 +762,11 @@
     "t": "Congressional Bills H.R. 5284, H.R. 8352, and H.R. 10159 Signed into Law",
     "ts": 1795228430000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-5284-h-r-8352-and-h-r-10159-signed-into-law/"
-   },
-   {
-    "det": 1795229457085,
-    "t": "NATIONAL ADOPTION MONTH, 2026",
-    "ts": 1795228298000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/11/national-adoption-month-2026/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law",
    "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings",
