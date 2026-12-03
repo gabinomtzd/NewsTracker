@@ -569,6 +569,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796259955630,
+    "t": "TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids’ Savings",
+    "ts": 1796258966000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/"
+   },
+   {
     "det": 1796257559475,
     "t": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
     "ts": 1796256832000,
@@ -741,16 +747,11 @@
     "t": "At Press Briefing, President Trump Touts Historic Wins for Americans, Signals Deal-Making on Healthcare",
     "ts": 1795225858000,
     "u": "https://www.whitehouse.gov/releases/2026/11/at-press-briefing-president-trump-touts-historic-wins-for-americans-signals-deal-making-on-healthcare/"
-   },
-   {
-    "det": null,
-    "t": "WHAT THEY ARE SAYING: Send the Bipartisan American Affordability and Jobs Act to President Trump’s Desk",
-    "ts": 1795215463000,
-    "u": "https://www.whitehouse.gov/releases/2026/11/what-they-are-saying-send-the-bipartisan-american-affordability-and-jobs-act-to-president-trumps-desk/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace",
