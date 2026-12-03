@@ -506,6 +506,12 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1796339158349,
+    "t": "Plan binacional para fortalecer la estrategia contra el gusano barrenador",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/plan-binacional-para-fortalecer-la-estrategia-contra-el-gusano-barrenador?idiom=es"
+   },
+   {
     "det": 1796326561275,
     "t": "Apoyo científico contra el gusano barrenador",
     "ts": null,
@@ -568,6 +574,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "plan-binacional-para-fortalecer-la-estrategia-contra-el-gusano-barrenador",
    "apoyo-cientifico-contra-el-gusano-barrenador",
    "restablece-exportacion-ganadera-desde-nogales-sonora",
    "atendemos-casos-de-influenza-aviar-ah5n1-en-parque-de-aguascalientes",
