@@ -569,6 +569,24 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796257559475,
+    "t": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
+    "ts": 1796256832000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/"
+   },
+   {
+    "det": 1796257558475,
+    "t": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law",
+    "ts": 1796256630000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/"
+   },
+   {
+    "det": 1796257557475,
+    "t": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace",
+    "ts": 1796256498000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/"
+   },
+   {
     "det": null,
     "t": "First Lady Melania Trump: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators",
     "ts": 1796231743000,
@@ -729,28 +747,13 @@
     "t": "WHAT THEY ARE SAYING: Send the Bipartisan American Affordability and Jobs Act to President Trump’s Desk",
     "ts": 1795215463000,
     "u": "https://www.whitehouse.gov/releases/2026/11/what-they-are-saying-send-the-bipartisan-american-affordability-and-jobs-act-to-president-trumps-desk/"
-   },
-   {
-    "det": null,
-    "t": "H.R. 10167 – Common Cents Act",
-    "ts": 1795203698000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/h-r-10167-common-cents-act/"
-   },
-   {
-    "det": null,
-    "t": "President Trump Taps Pentagon Cyber Chief Kirsten Davies as National Cyber Director",
-    "ts": 1795193592000,
-    "u": "https://www.whitehouse.gov/releases/2026/11/president-trump-taps-pentagon-cyber-chief-kirsten-davies-as-national-cyber-director/"
-   },
-   {
-    "det": 1795446048078,
-    "t": "President Trump Brings Home Billions in Economic Growth and Strengthens America’s Security",
-    "ts": 1795189193000,
-    "u": "https://www.whitehouse.gov/releases/2026/11/president-trump-brings-home-billions-in-economic-growth-and-strengthens-americas-security/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine",
+   "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law",
+   "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators",
    "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk",
    "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again",
