@@ -326,6 +326,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1796310061019,
+    "t": "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0703/"
+   },
+   {
     "det": 1796225457441,
     "t": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
     "ts": null,
@@ -466,6 +472,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "sb0703",
    "sb0702",
    "sb0701",
    "sb0700",
