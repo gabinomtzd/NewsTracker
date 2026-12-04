@@ -592,6 +592,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796349954845,
+    "t": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again",
+    "ts": 1796348355000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/"
+   },
+   {
     "det": 1796338856312,
     "t": "Presidential Message on National Impaired Driving Prevention Month",
     "ts": 1796337913000,
@@ -764,16 +770,11 @@
     "t": "Voting Begins for the 2026 National Thanksgiving Turkey Pardon Ceremony",
     "ts": 1795445238000,
     "u": "https://www.whitehouse.gov/releases/2026/11/voting-begins-for-the-2026-national-thanksgiving-turkey-pardon-ceremony/"
-   },
-   {
-    "det": 1795229459085,
-    "t": "Fact Sheet: President Donald J. Trump Protects the Executive’s Privileges and Enhances Efficiencies in Federal Contracting",
-    "ts": 1795229186000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-protects-the-executives-privileges-and-enhances-efficiencies-in-federal-contracting/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44",
    "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law",
