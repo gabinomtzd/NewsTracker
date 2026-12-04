@@ -1363,6 +1363,12 @@
   "nombre": "Secretaría de Economía - Prensa",
   "ultimas": [
    {
+    "det": 1796421356676,
+    "t": "México concluye su Presidencia Pro Tempore al frente de la Alianza del Pacífico con acuerdos para fortalecer la integración regional",
+    "ts": null,
+    "u": "https://www.gob.mx/se/prensa/mexico-concluye-su-presidencia-pro-tempore-al-frente-de-la-alianza-del-pacifico-con-acuerdos-para-fortalecer-la-integracion-regional?idiom=es"
+   },
+   {
     "det": 1796331068589,
     "t": "Concluye la Ruta Logística MX con 182 mil constancias de participación",
     "ts": null,
@@ -1443,6 +1449,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "mexico-concluye-su-presidencia-pro-tempore-al-frente-de-la-alianza-del-pacifico-con-acuerdos-para-fortalecer-la-integracion-regional",
    "concluye-la-ruta-logistica-mx-con-182-mil-constancias-de-participacion",
    "se-anuncian-cupos-de-carnicos-para-2027",
    "el-secretario-de-economia-marcelo-ebrard-gana-el-premio-hombres-y-mujeres-de-la-casa-2026",
