@@ -596,6 +596,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796414755859,
+    "t": "Presidential Message on Hanukkah",
+    "ts": 1796414400000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/"
+   },
+   {
     "det": 1796414456881,
     "t": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways",
     "ts": 1796413778000,
@@ -768,16 +774,11 @@
     "t": "First Lady Melania Trump Hails America’s Armed Forces",
     "ts": 1795461612000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-hails-americas-armed-forces/"
-   },
-   {
-    "det": 1795451460606,
-    "t": "ICYMI: “White House Convenes Elite Team To Prevent Air Traffic Outages Ahead Of Thanksgiving”",
-    "ts": 1795450291000,
-    "u": "https://www.whitehouse.gov/releases/2026/11/icymi-white-house-convenes-elite-team-to-prevent-air-traffic-outages-ahead-of-thanksgiving/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304",
    "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44",
