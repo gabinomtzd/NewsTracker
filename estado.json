@@ -604,6 +604,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796437855639,
+    "t": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
+    "ts": 1796436778000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/"
+   },
+   {
     "det": 1796436657027,
     "t": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
     "ts": 1796434831000,
@@ -776,16 +782,11 @@
     "t": "Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
     "ts": 1795476972000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/11/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/"
-   },
-   {
-    "det": null,
-    "t": "Fact Sheet: President Donald J. Trump Ensures Expeditious Enforcements of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
-    "ts": 1795476837000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-ensures-expeditious-enforcements-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026",
    "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304",
