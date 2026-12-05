@@ -606,8 +606,14 @@
    {
     "det": 1796433959882,
     "t": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
-    "ts": 1796433671000,
+    "ts": 1796434030000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne/"
+   },
+   {
+    "det": 1796434556665,
+    "t": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne’s Legacy Against Radicals Who Seek to Tear Down American Culture",
+    "ts": 1796433848000,
+    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/"
    },
    {
     "det": 1796414755859,
@@ -776,17 +782,12 @@
     "t": "Fact Sheet: President Donald J. Trump Ensures Expeditious Enforcements of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
     "ts": 1795476837000,
     "u": "https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-ensures-expeditious-enforcements-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/"
-   },
-   {
-    "det": 1795473967219,
-    "t": "President Trump Stands with Victims’ Families as Newsom Grants Mass Clemency to Depraved Killers",
-    "ts": 1795473230000,
-    "u": "https://www.whitehouse.gov/releases/2026/11/president-trump-stands-with-victims-families-as-newsom-grants-mass-clemency-to-depraved-killers/"
    }
   ],
   "uv": 3,
   "vistos": [
    "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne",
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304",
    "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again",
@@ -900,12 +901,6 @@
   "fallos": 0,
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
-   {
-    "det": 1796434257322,
-    "t": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
-    "ts": 1796434030000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne/"
-   },
    {
     "det": 1796329556612,
     "t": "Nominations Sent to the Senate",
@@ -1079,11 +1074,16 @@
     "t": "National Manufacturing Day, 2026",
     "ts": 1790969398000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/10/national-manufacturing-day-2026/"
+   },
+   {
+    "det": null,
+    "t": "Eliminating Disease-Carrying Pests And Restoring Enjoyment Of The Great Outdoors",
+    "ts": 1790717028000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/09/eliminating-disease-carrying-pests-and-restoring-enjoyment-of-the-great-outdoors/"
    }
   ],
   "uv": 3,
   "vistos": [
-   "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne",
    "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060",
@@ -1114,6 +1114,7 @@
    "https://www.whitehouse.gov/presidential-actions/2026/10/emergency-tax-relief-on-diesel-fuel",
    "https://www.whitehouse.gov/presidential-actions/2026/10/national-manufacturing-day-2026",
    "https://www.whitehouse.gov/presidential-actions/2026/09/eliminating-disease-carrying-pests-and-restoring-enjoyment-of-the-great-outdoors",
+   "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne",
    "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence",
    "https://www.whitehouse.gov/presidential-actions/2026/09/streamlining-access-to-government-services-through-america-gov",
    "https://www.whitehouse.gov/presidential-actions/2026/09/nominations-sent-to-the-senate-e1fc",
