@@ -902,6 +902,12 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1796434855175,
+    "t": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
+    "ts": 1796434831000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/"
+   },
+   {
     "det": 1796329556612,
     "t": "Nominations Sent to the Senate",
     "ts": 1796329440000,
@@ -1074,16 +1080,11 @@
     "t": "National Manufacturing Day, 2026",
     "ts": 1790969398000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/10/national-manufacturing-day-2026/"
-   },
-   {
-    "det": null,
-    "t": "Eliminating Disease-Carrying Pests And Restoring Enjoyment Of The Great Outdoors",
-    "ts": 1790717028000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/09/eliminating-disease-carrying-pests-and-restoring-enjoyment-of-the-great-outdoors/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c",
    "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060",
