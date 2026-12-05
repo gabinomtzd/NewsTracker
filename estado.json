@@ -903,6 +903,12 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1796436954551,
+    "t": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
+    "ts": 1796436778000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/"
+   },
+   {
     "det": 1796434855175,
     "t": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
     "ts": 1796434831000,
@@ -1075,16 +1081,11 @@
     "t": "Emergency Tax Relief on Diesel Fuel",
     "ts": 1791249233000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/10/emergency-tax-relief-on-diesel-fuel/"
-   },
-   {
-    "det": null,
-    "t": "National Manufacturing Day, 2026",
-    "ts": 1790969398000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/10/national-manufacturing-day-2026/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026",
    "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c",
    "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999",
