@@ -605,6 +605,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796522456579,
+    "t": "President Trump Delivers Historic Investment in American Technological Dominance",
+    "ts": 1796522130000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/"
+   },
+   {
     "det": 1796437855639,
     "t": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
     "ts": 1796436778000,
@@ -777,16 +783,11 @@
     "t": "Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law",
     "ts": 1795477192000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1550-h-r-4930-and-h-r-8552-signed-into-law/"
-   },
-   {
-    "det": null,
-    "t": "Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
-    "ts": 1795476972000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/11/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b",
    "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026",
    "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture",
