@@ -1,4 +1,76 @@
 {
+ "13eb32c688": {
+  "fallos": 0,
+  "nombre": "SHCP - Prensa",
+  "ultimas": [
+   {
+    "det": null,
+    "t": "Comunicado conjunto",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/comunicado-conjunto-442406?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Comunicado No. 99 Hacienda realiza la quinta subasta simultánea de Bondes G y Bono S de 2026",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/comunicado-no-99-hacienda-realiza-la-quinta-subasta-simultanea-de-bondes-g-y-bono-s-de-2026?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Nota informativa",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/nota-informativa-442163?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Comunicado No. 98",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/comunicado-no-98-442050?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Comunicado No. 97 Finanzas públicas y deuda pública a octubre de 2026",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/comunicado-no-97-finanzas-publicas-y-deuda-publica-a-octubre-de-2026?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Nota informativa",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/nota-informativa-441889?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Nota informativa",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/nota-informativa-441773?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Comunicado No. 96 Hacienda rechaza señalamientos de irregularidades por 138.9 millones de pesos en el INDAABIN",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/hacienda-rechaza-senalamientos-de-irregularidades-por-138-9-millones-de-pesos-en-el-indaabin?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Comunicado No. 95 La UIF da cumplimiento a resolución judicial sobre acceso parcial de recursos a ex funcionario del gobierno de Sinaloa",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/comunicado-no-95-la-uif-da-cumplimiento-a-resolucion-judicial-sobre-acceso-parcial-de-recursos-a-ex-funcionario-del-gobierno-de-sinaloa?idiom=es"
+   }
+  ],
+  "uv": 3,
+  "vistos": [
+   "comunicado-conjunto-442406",
+   "comunicado-no-99-hacienda-realiza-la-quinta-subasta-simultanea-de-bondes-g-y-bono-s-de-2026",
+   "nota-informativa-442163",
+   "comunicado-no-98-442050",
+   "comunicado-no-97-finanzas-publicas-y-deuda-publica-a-octubre-de-2026",
+   "nota-informativa-441889",
+   "nota-informativa-441773",
+   "hacienda-rechaza-senalamientos-de-irregularidades-por-138-9-millones-de-pesos-en-el-indaabin",
+   "comunicado-no-95-la-uif-da-cumplimiento-a-resolucion-judicial-sobre-acceso-parcial-de-recursos-a-ex-funcionario-del-gobierno-de-sinaloa"
+  ]
+ },
  "17697cdd26": {
   "fallos": 0,
   "nombre": "USDA - Latest News",
