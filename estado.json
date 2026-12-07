@@ -606,6 +606,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796605259573,
+    "t": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
+    "ts": 1796600510000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/"
+   },
+   {
     "det": 1796522456579,
     "t": "President Trump Delivers Historic Investment in American Technological Dominance",
     "ts": 1796522130000,
@@ -778,16 +784,11 @@
     "t": "Gas Prices Plunge Ahead of Thanksgiving — Just as President Trump Predicted",
     "ts": 1795540720000,
     "u": "https://www.whitehouse.gov/releases/2026/11/gas-prices-plunge-ahead-of-thanksgiving-just-as-president-trump-predicted/"
-   },
-   {
-    "det": null,
-    "t": "Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law",
-    "ts": 1795477192000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1550-h-r-4930-and-h-r-8552-signed-into-law/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b",
    "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026",
    "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c",
