@@ -600,6 +600,12 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1796683557994,
+    "t": "Listos los lineamientos para certificar Buenas Prácticas de Manufactura",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/listos-los-lineamientos-para-certificar-buenas-practicas-de-manufactura?idiom=es"
+   },
+   {
     "det": 1796339158349,
     "t": "Plan binacional para fortalecer la estrategia contra el gusano barrenador",
     "ts": null,
@@ -668,6 +674,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "listos-los-lineamientos-para-certificar-buenas-practicas-de-manufactura",
    "plan-binacional-para-fortalecer-la-estrategia-contra-el-gusano-barrenador",
    "apoyo-cientifico-contra-el-gusano-barrenador",
    "restablece-exportacion-ganadera-desde-nogales-sonora",
