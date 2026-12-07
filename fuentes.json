@@ -48,5 +48,14 @@
     "url": "https://www.gob.mx/senasica/archivo/articulos?idiom=es&filter_origin=archive",
     "patron_enlace": "/senasica/(es/)?(articulos|prensa)/[^/?#]+",
     "id_regex": "/senasica/(?:es/)?(?:articulos|prensa)/([^/?#]+)"
+  },
+  {
+    "nombre": "SHCP - Prensa",
+    "tipo": "html",
+    "bandera": "🇲🇽",
+    "solo_github": true,
+    "url": "https://www.gob.mx/shcp/archivo/prensa?idiom=es",
+    "patron_enlace": "/shcp/(es/)?prensa/[^/?#]+",
+    "id_regex": "/shcp/(?:es/)?prensa/([^/?#]+)"
   }
 ]
