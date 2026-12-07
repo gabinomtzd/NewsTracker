@@ -334,6 +334,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1796657459399,
+    "t": "Treasury Announces Fourth Round of Sanctions Modernization Actions",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0705/"
+   },
+   {
     "det": 1796418055217,
     "t": "The Trump Administration Congratulates Alaska for Leading the Way on Expanding Educational Opportunities",
     "ts": null,
@@ -486,6 +492,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "sb0705",
    "sb0704",
    "sb0703",
    "sb0702",
