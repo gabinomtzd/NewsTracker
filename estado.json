@@ -722,12 +722,6 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
-    "det": 1796751655463,
-    "t": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
-    "ts": 1796751473000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/"
-   },
-   {
     "det": null,
     "t": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
     "ts": 1796680171000,
@@ -900,11 +894,16 @@
     "t": "Thanksgiving Day, 2026",
     "ts": 1795617000000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/"
+   },
+   {
+    "det": null,
+    "t": "First Lady Melania Trump Secures Reunification of Nine Additional Children with their Families",
+    "ts": 1795608060000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/"
    }
   ],
   "uv": 3,
   "vistos": [
-   "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary",
    "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b",
@@ -935,6 +934,7 @@
    "https://www.whitehouse.gov/releases/2026/11/trump-administrations-whole-of-government-effort-safely-neutralizes-obama-era-explosives-threat-in-iowa",
    "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026",
    "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families",
+   "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free",
    "https://www.whitehouse.gov/releases/2026/11/gas-prices-plunge-ahead-of-thanksgiving-just-as-president-trump-predicted",
    "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1550-h-r-4930-and-h-r-8552-signed-into-law",
    "https://www.whitehouse.gov/presidential-actions/2026/11/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes",
