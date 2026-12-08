@@ -731,6 +731,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796771155178,
+    "t": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
+    "ts": 1796769612000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/"
+   },
+   {
     "det": 1796766358592,
     "t": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
     "ts": 1796765519000,
@@ -903,16 +909,11 @@
     "t": "First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence",
     "ts": 1796047200000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/"
-   },
-   {
-    "det": 1795655152711,
-    "t": "President Trump Unleashes Whole-of-Government Effort to Protect America’s Critical Infrastructure",
-    "ts": 1795653539000,
-    "u": "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital",
    "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free",
