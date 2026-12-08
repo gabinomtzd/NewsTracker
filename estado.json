@@ -731,6 +731,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796766358592,
+    "t": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
+    "ts": 1796765519000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/"
+   },
+   {
     "det": 1796758855864,
     "t": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
     "ts": 1796758068000,
@@ -903,16 +909,11 @@
     "t": "President Trump Unleashes Whole-of-Government Effort to Protect America’s Critical Infrastructure",
     "ts": 1795653539000,
     "u": "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/"
-   },
-   {
-    "det": 1795649153608,
-    "t": "Trump Administration Leads Whole-of-Government Effort to Safely Neutralize Obama-Era Explosives Threat in Iowa",
-    "ts": 1795648256000,
-    "u": "https://www.whitehouse.gov/releases/2026/11/trump-administrations-whole-of-government-effort-safely-neutralizes-obama-era-explosives-threat-in-iowa/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital",
    "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary",
