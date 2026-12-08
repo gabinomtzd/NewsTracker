@@ -316,6 +316,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-the-baranskyi-iranian-oil-network-and-an-iranian-prison-responsible-for-human-rights-abuses",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-at-the-kennedy-center-honors-medallion-dinner",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/finland-national-day-2",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-from-the-international-contact-group-for-the-great-lakes-region",
@@ -406,6 +407,12 @@
   "fallos": 0,
   "nombre": "Treasury - Press Releases",
   "ultimas": [
+   {
+    "det": 1796743856209,
+    "t": "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0707/"
+   },
    {
     "det": 1796742062759,
     "t": "Operation Economic Outcast Targets Major Oil Network",
@@ -571,6 +578,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "sb0707",
    "sb0706",
    "sb0705",
    "sb0704",
