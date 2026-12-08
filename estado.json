@@ -615,8 +615,14 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1796752855870,
+    "t": "Descartamos enfermedad exótica en Agua Prieta, Sonora",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/descartamos-enfermedad-exotica-en-agua-prieta-sonora?idiom=es"
+   },
+   {
     "det": 1796750756335,
-    "t": "Activamos protocolo para identificar origen de lesiones vesiculares en becerro en estación cuarentenaria de Agua Prieta, Sonora",
+    "t": "Activamos protocolo para identificar origen de aftas en becerro en Agua Prieta, Sonora",
     "ts": null,
     "u": "https://www.gob.mx/senasica/es/articulos/activamos-protocolo-para-identificar-origen-de-lesiones-vesiculares-en-becerro-en-estacion-cuarentenaria-de-agua-prieta-sonora?idiom=es"
    },
@@ -701,6 +707,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "descartamos-enfermedad-exotica-en-agua-prieta-sonora",
    "activamos-protocolo-para-identificar-origen-de-lesiones-vesiculares-en-becerro-en-estacion-cuarentenaria-de-agua-prieta-sonora",
    "listos-los-lineamientos-para-certificar-buenas-practicas-de-manufactura",
    "50-anos-de-colaboracion-conjunta-por-la-sanidad-de-america-del-norte",
@@ -721,12 +728,6 @@
   "fallos": 0,
   "nombre": "Casa Blanca - News",
   "ultimas": [
-   {
-    "det": null,
-    "t": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
-    "ts": 1796751473000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/"
-   },
    {
     "det": null,
     "t": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
@@ -900,11 +901,16 @@
     "t": "Thanksgiving Day, 2026",
     "ts": 1795617000000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/"
+   },
+   {
+    "det": null,
+    "t": "First Lady Melania Trump Secures Reunification of Nine Additional Children with their Families",
+    "ts": 1795608060000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/"
    }
   ],
   "uv": 3,
   "vistos": [
-   "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary",
    "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b",
@@ -935,6 +941,7 @@
    "https://www.whitehouse.gov/releases/2026/11/trump-administrations-whole-of-government-effort-safely-neutralizes-obama-era-explosives-threat-in-iowa",
    "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026",
    "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families",
+   "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free",
    "https://www.whitehouse.gov/releases/2026/11/gas-prices-plunge-ahead-of-thanksgiving-just-as-president-trump-predicted",
    "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1550-h-r-4930-and-h-r-8552-signed-into-law",
    "https://www.whitehouse.gov/presidential-actions/2026/11/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes",
