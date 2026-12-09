@@ -639,6 +639,12 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1796852464636,
+    "t": "Alerta de comercialización de medicamentos antirrábicos irregulares",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/alerta-de-comercializacion-de-medicamentos-antirrabicos-irregulares?idiom=es"
+   },
+   {
     "det": 1796752855870,
     "t": "Descartamos enfermedad exótica en Agua Prieta, Sonora",
     "ts": null,
@@ -731,6 +737,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "alerta-de-comercializacion-de-medicamentos-antirrabicos-irregulares",
    "descartamos-enfermedad-exotica-en-agua-prieta-sonora",
    "activamos-protocolo-para-identificar-origen-de-lesiones-vesiculares-en-becerro-en-estacion-cuarentenaria-de-agua-prieta-sonora",
    "listos-los-lineamientos-para-certificar-buenas-practicas-de-manufactura",
