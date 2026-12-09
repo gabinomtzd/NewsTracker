@@ -753,6 +753,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796850355636,
+    "t": "President Trump Ends Biden’s Race-Based Contracting Racket",
+    "ts": 1796849113000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket/"
+   },
+   {
     "det": 1796848556489,
     "t": "Congressional Bills H.R. 973, H.R. 1190, H.R. 2478, H.R. 5235, H.R. 9496, and H.R. 1155 Signed into Law",
     "ts": 1796847356000,
@@ -925,16 +931,11 @@
     "t": "Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data",
     "ts": 1796063620000,
     "u": "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/"
-   },
-   {
-    "det": null,
-    "t": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
-    "ts": 1796060059000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law",
    "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital",
