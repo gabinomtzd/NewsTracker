@@ -1519,6 +1519,12 @@
   "nombre": "Secretaría de Economía - Prensa",
   "ultimas": [
    {
+    "det": 1796841656829,
+    "t": "México realiza la infusión de células CAR-T en el sector salud público como parte de un estudio clínico con INCMNSZ y el IPN",
+    "ts": null,
+    "u": "https://www.gob.mx/se/prensa/mexico-realiza-la-infusion-de-celulas-car-t-en-el-sector-salud-publico-como-parte-de-un-estudio-clinico-con-incmnsz-y-el-ipn?idiom=es"
+   },
+   {
     "det": 1796780157409,
     "t": "La Secretaría de Economía instala consejos consultivos para fortalecer la proveeduría nacional en energía",
     "ts": null,
@@ -1611,6 +1617,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "mexico-realiza-la-infusion-de-celulas-car-t-en-el-sector-salud-publico-como-parte-de-un-estudio-clinico-con-incmnsz-y-el-ipn",
    "la-secretaria-de-economia-instala-consejos-consultivos-para-fortalecer-la-proveeduria-nacional-en-energia",
    "mexico-concluye-su-presidencia-pro-tempore-al-frente-de-la-alianza-del-pacifico-con-acuerdos-para-fortalecer-la-integracion-regional",
    "concluye-la-ruta-logistica-mx-con-182-mil-constancias-de-participacion",
