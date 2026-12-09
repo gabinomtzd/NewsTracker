@@ -323,6 +323,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "https://www.state.gov/releases/office-of-the-spokesman/2026/12/disrupting-cartel-de-jalisco-nueva-generacions-financial-network",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-turkish-foreign-minister-fidan-3",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-romania-foreign-minister-neculaescu",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-the-baranskyi-iranian-oil-network-and-an-iranian-prison-responsible-for-human-rights-abuses",
@@ -416,6 +417,12 @@
   "fallos": 0,
   "nombre": "Treasury - Press Releases",
   "ultimas": [
+   {
+    "det": 1796848558104,
+    "t": "FATF Report Recognizes U.S. Leadership in Combating Illicit Finance",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0709/"
+   },
    {
     "det": 1796832053733,
     "t": "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader’s Network",
@@ -593,6 +600,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "sb0709",
    "sb0708",
    "sb0707",
    "sb0706",
@@ -744,6 +752,12 @@
   "fallos": 0,
   "nombre": "Casa Blanca - News",
   "ultimas": [
+   {
+    "det": 1796848556489,
+    "t": "Congressional Bills H.R. 973, H.R. 1190, H.R. 2478, H.R. 5235, H.R. 9496, and H.R. 1155 Signed into Law",
+    "ts": 1796847356000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/"
+   },
    {
     "det": 1796771155178,
     "t": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
@@ -917,16 +931,11 @@
     "t": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
     "ts": 1796060059000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/"
-   },
-   {
-    "det": 1796049058951,
-    "t": "First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence",
-    "ts": 1796047200000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law",
    "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital",
