@@ -754,6 +754,12 @@
   "ultimas": [
    {
     "det": null,
+    "t": "Providing An Order Of Succession Within The Department of Justice",
+    "ts": 1796850473000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/"
+   },
+   {
+    "det": null,
     "t": "President Trump Ends Biden’s Race-Based Contracting Racket",
     "ts": 1796849113000,
     "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket/"
@@ -925,16 +931,11 @@
     "t": "Nominations Sent to the Senate",
     "ts": 1796070463000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/"
-   },
-   {
-    "det": null,
-    "t": "Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data",
-    "ts": 1796063620000,
-    "u": "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law",
    "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens",
@@ -965,7 +966,6 @@
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999",
    "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060",
    "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data",
-   "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice",
    "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house",
    "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence",
    "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure",
