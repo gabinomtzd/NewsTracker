@@ -4,6 +4,12 @@
   "nombre": "SHCP - Prensa",
   "ultimas": [
    {
+    "det": 1796832056076,
+    "t": "Comunicado No. 100",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/comunicado-no-100?idiom=es"
+   },
+   {
     "det": null,
     "t": "Comunicado conjunto",
     "ts": null,
@@ -60,6 +66,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "comunicado-no-100",
    "comunicado-conjunto-442406",
    "comunicado-no-99-hacienda-realiza-la-quinta-subasta-simultanea-de-bondes-g-y-bono-s-de-2026",
    "nota-informativa-442163",
@@ -410,6 +417,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1796832053733,
+    "t": "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader’s Network",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0708/"
+   },
+   {
     "det": 1796743856209,
     "t": "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast",
     "ts": null,
@@ -580,6 +593,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "sb0708",
    "sb0707",
    "sb0706",
    "sb0705",
