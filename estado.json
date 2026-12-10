@@ -1086,6 +1086,12 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1796938257706,
+    "t": "Protecting Americans from Foreign Extremism",
+    "ts": 1796938109000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/"
+   },
+   {
     "det": 1796919356641,
     "t": "Establishing the National Compact to Defeat Violent Crime",
     "ts": 1796919268000,
@@ -1258,16 +1264,11 @@
     "t": "Establishment of a Committee of Inquiry to Investigate Allegations of False Statements by Lisa DeNell Cook",
     "ts": 1791421200000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/10/establishment-of-a-committee-of-inquiry-to-investigate-allegations-of-false-statements-by-lisa-denell-cook/"
-   },
-   {
-    "det": null,
-    "t": "National Energy Dominance Month, 2026",
-    "ts": 1791403521000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/10/national-energy-dominance-month-2026/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism",
    "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime",
    "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice",
    "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026",
