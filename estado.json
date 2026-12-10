@@ -1078,6 +1078,12 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1796919356641,
+    "t": "Establishing the National Compact to Defeat Violent Crime",
+    "ts": 1796919268000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/"
+   },
+   {
     "det": 1796850661389,
     "t": "Providing An Order Of Succession Within The Department of Justice",
     "ts": 1796850473000,
@@ -1250,16 +1256,11 @@
     "t": "National Energy Dominance Month, 2026",
     "ts": 1791403521000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/10/national-energy-dominance-month-2026/"
-   },
-   {
-    "det": null,
-    "t": "Columbus Day, 2026",
-    "ts": 1791402468000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/10/columbus-day-2026/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime",
    "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice",
    "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026",
    "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c",
