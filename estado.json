@@ -430,6 +430,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1796943359808,
+    "t": "Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0710/"
+   },
+   {
     "det": 1796848558104,
     "t": "FATF Report Recognizes U.S. Leadership in Combating Illicit Finance",
     "ts": null,
@@ -602,16 +608,11 @@
     "t": "Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0681/"
-   },
-   {
-    "det": null,
-    "t": "Quarterly Refunding Statement of Assistant Secretary for Financial Markets Hunter McMaster",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0678/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "sb0710",
    "sb0709",
    "sb0708",
    "sb0707",
