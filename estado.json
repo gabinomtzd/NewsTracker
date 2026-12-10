@@ -4,6 +4,12 @@
   "nombre": "SHCP - Prensa",
   "ultimas": [
    {
+    "det": 1796862358125,
+    "t": "Comunicado No. 101 S&P ratifica la calificación crediticia de México y mejora sus perspectivas de crecimiento económico",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/comunicado-no-101-s-p-ratifica-la-calificacion-crediticia-de-mexico-y-mejora-sus-perspectivas-de-crecimiento-economico?idiom=es"
+   },
+   {
     "det": 1796832056076,
     "t": "Comunicado No. 100",
     "ts": null,
@@ -66,6 +72,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "comunicado-no-101-s-p-ratifica-la-calificacion-crediticia-de-mexico-y-mejora-sus-perspectivas-de-crecimiento-economico",
    "comunicado-no-100",
    "comunicado-conjunto-442406",
    "comunicado-no-99-hacienda-realiza-la-quinta-subasta-simultanea-de-bondes-g-y-bono-s-de-2026",
