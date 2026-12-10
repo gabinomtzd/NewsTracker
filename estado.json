@@ -768,6 +768,18 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1796919971833,
+    "t": "Establishing the National Compact to Defeat Violent Crime",
+    "ts": 1796919268000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/"
+   },
+   {
+    "det": 1796919970833,
+    "t": "Fact Sheet: President Donald J. Trump Establishes The National Compact to Defeat Violent Crime",
+    "ts": 1796919260000,
+    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/"
+   },
+   {
     "det": null,
     "t": "Providing An Order Of Succession Within The Department of Justice",
     "ts": 1796850473000,
@@ -934,22 +946,12 @@
     "t": "Trump Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start",
     "ts": 1796142615000,
     "u": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/"
-   },
-   {
-    "det": null,
-    "t": "Nominations Sent to the Senate",
-    "ts": 1796090008000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/"
-   },
-   {
-    "det": 1796071257156,
-    "t": "Nominations Sent to the Senate",
-    "ts": 1796070463000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime",
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime",
    "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law",
