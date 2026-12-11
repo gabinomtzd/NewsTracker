@@ -776,6 +776,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797024665979,
+    "t": "AMERICA’S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others",
+    "ts": 1797023552000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/"
+   },
+   {
     "det": 1797019856798,
     "t": "President Trump Scores Major Wins for the American People in a Week of Bold Action",
     "ts": 1797018146000,
@@ -948,16 +954,11 @@
     "t": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
     "ts": 1796256832000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/"
-   },
-   {
-    "det": 1796257558475,
-    "t": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law",
-    "ts": 1796256630000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country",
    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism",
@@ -1093,6 +1094,12 @@
   "fallos": 0,
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
+   {
+    "det": 1797024667427,
+    "t": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+    "ts": 1797024449000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+   },
    {
     "det": 1796938257706,
     "t": "Protecting Americans from Foreign Extremism",
@@ -1266,16 +1273,11 @@
     "t": "Implementing the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
     "ts": 1792197264000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/"
-   },
-   {
-    "det": null,
-    "t": "Establishment of a Committee of Inquiry to Investigate Allegations of False Statements by Lisa DeNell Cook",
-    "ts": 1791421200000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/10/establishment-of-a-committee-of-inquiry-to-investigate-allegations-of-false-statements-by-lisa-denell-cook/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026",
    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism",
    "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime",
    "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice",
