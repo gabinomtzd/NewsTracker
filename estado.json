@@ -776,18 +776,6 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
-    "det": 1797025559630,
-    "t": "National Security Presidential Memorandum/NSPM-19",
-    "ts": 1797024970000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
-   },
-   {
-    "det": 1797025558630,
-    "t": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
-    "ts": 1797024449000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
-   },
-   {
     "det": 1797024665979,
     "t": "AMERICA’S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others",
     "ts": 1797023552000,
@@ -954,12 +942,22 @@
     "t": "Congressional Bill H.R. 2347 Signed into Law",
     "ts": 1796328541000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+   },
+   {
+    "det": null,
+    "t": "TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids’ Savings",
+    "ts": 1796258966000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/"
+   },
+   {
+    "det": null,
+    "t": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
+    "ts": 1796256832000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/"
    }
   ],
   "uv": 3,
   "vistos": [
-   "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
-   "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026",
    "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country",
@@ -990,6 +988,8 @@
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law",
    "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine",
+   "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
+   "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators",
