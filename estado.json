@@ -776,6 +776,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797026753919,
+    "t": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
+    "ts": 1797025050000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/"
+   },
+   {
     "det": null,
     "t": "National Security Presidential Memorandum/NSPM-19",
     "ts": 1797024970000,
@@ -948,16 +954,11 @@
     "t": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
     "ts": 1796329050000,
     "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"
-   },
-   {
-    "det": 1796329864231,
-    "t": "Congressional Bill H.R. 2347 Signed into Law",
-    "ts": 1796328541000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
    "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026",
    "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others",
