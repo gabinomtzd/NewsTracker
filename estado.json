@@ -776,6 +776,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797019856798,
+    "t": "President Trump Scores Major Wins for the American People in a Week of Bold Action",
+    "ts": 1797018146000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/"
+   },
+   {
     "det": null,
     "t": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country",
     "ts": 1796938748000,
@@ -948,16 +954,11 @@
     "t": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law",
     "ts": 1796256630000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/"
-   },
-   {
-    "det": 1796257557475,
-    "t": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace",
-    "ts": 1796256498000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country",
    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism",
    "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief",
