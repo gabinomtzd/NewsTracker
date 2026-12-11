@@ -1095,6 +1095,18 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1797025255391,
+    "t": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
+    "ts": 1797025050000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/"
+   },
+   {
+    "det": 1797025254391,
+    "t": "National Security Presidential Memorandum/NSPM-19",
+    "ts": 1797024970000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+   },
+   {
     "det": 1797024667427,
     "t": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
     "ts": 1797024449000,
@@ -1261,22 +1273,12 @@
     "t": "Adjusting Imports of Wind Turbines and Their Parts and Components into the United States",
     "ts": 1792697531000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-wind-turbines-and-their-parts-and-components-into-the-united-states/"
-   },
-   {
-    "det": null,
-    "t": "Advancing Women’s Health to Improve Outcomes in All Phases of Life",
-    "ts": 1792423557000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/10/advancing-womens-health-to-improve-outcomes-in-all-phases-of-life/"
-   },
-   {
-    "det": null,
-    "t": "Implementing the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
-    "ts": 1792197264000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
+   "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
    "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026",
    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism",
    "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime",
