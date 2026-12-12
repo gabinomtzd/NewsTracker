@@ -778,6 +778,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797101083281,
+    "t": "Congressional Bill H.R. 1520 Signed into Law",
+    "ts": 1797097898000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+   },
+   {
     "det": 1797098461809,
     "t": "Presidential Message on the Feast of Our Lady of Guadalupe",
     "ts": 1797095340000,
@@ -950,16 +956,11 @@
     "t": "Presidential Message on National Impaired Driving Prevention Month",
     "ts": 1796337913000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/"
-   },
-   {
-    "det": 1796330470122,
-    "t": "Nominations Sent to the Senate",
-    "ts": 1796329440000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe",
    "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
