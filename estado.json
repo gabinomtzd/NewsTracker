@@ -778,6 +778,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797098461809,
+    "t": "Presidential Message on the Feast of Our Lady of Guadalupe",
+    "ts": 1797095340000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/"
+   },
+   {
     "det": 1797026753919,
     "t": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
     "ts": 1797025050000,
@@ -950,16 +956,11 @@
     "t": "Nominations Sent to the Senate",
     "ts": 1796329440000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/"
-   },
-   {
-    "det": 1796330156820,
-    "t": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
-    "ts": 1796329050000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe",
    "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
    "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026",
