@@ -4,6 +4,12 @@
   "nombre": "SHCP - Prensa",
   "ultimas": [
    {
+    "det": 1797206457565,
+    "t": "Comunicado No. 103",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/comunicado-no-103?idiom=es"
+   },
+   {
     "det": 1797120056747,
     "t": "Comunicado No. 102",
     "ts": null,
@@ -78,6 +84,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "comunicado-no-103",
    "comunicado-no-102-443149",
    "comunicado-no-101-s-p-ratifica-la-calificacion-crediticia-de-mexico-y-mejora-sus-perspectivas-de-crecimiento-economico",
    "comunicado-no-100",
