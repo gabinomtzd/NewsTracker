@@ -794,6 +794,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797273357527,
+    "t": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes",
+    "ts": 1797271624000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/"
+   },
+   {
     "det": 1797202858248,
     "t": "Presidential Message on the 390th Birthday of the National Guard",
     "ts": 1797198203000,
@@ -966,16 +972,11 @@
     "t": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways",
     "ts": 1796413778000,
     "u": "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/"
-   },
-   {
-    "det": 1796349954845,
-    "t": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again",
-    "ts": 1796348355000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe",
