@@ -899,6 +899,12 @@
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/"
    },
    {
+    "det": 1797365441550,
+    "t": "Fact Sheet: President Donald J. Trump Strengthens American Cybersecurity in the Era of Super Intelligence",
+    "ts": 1797028440000,
+    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/"
+   },
+   {
     "det": 1797026753919,
     "t": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
     "ts": 1797025050000,
@@ -993,12 +999,6 @@
     "t": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
     "ts": 1796765519000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/"
-   },
-   {
-    "det": 1796758855864,
-    "t": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
-    "ts": 1796758068000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/"
    }
   ],
   "uv": 3,
@@ -1016,6 +1016,7 @@
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe",
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence",
    "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
    "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026",
