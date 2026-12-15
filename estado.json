@@ -1148,6 +1148,12 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1797363353616,
+    "t": "Doral Declaration",
+    "ts": 1797363250000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+   },
+   {
     "det": 1797351057099,
     "t": "The Trump Route for International Peace and Prosperity Accords Declaration",
     "ts": 1797350853000,
@@ -1320,16 +1326,11 @@
     "t": "DECREASING HOUSING COSTS FOR THE AMERICAN PEOPLE",
     "ts": 1792702118000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/10/decreasing-housing-costs-for-the-american-people/"
-   },
-   {
-    "det": null,
-    "t": "Presidential Determination Pursuant to Section 303 of the Defense Production Act of 1950, as Amended, on Domestic Petroleum Production, Refining, and Logistics ",
-    "ts": 1792701676000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/10/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-domestic-petroleum-production-refining-and-logistics-capacity-c139/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration",
    "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration",
    "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
