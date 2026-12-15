@@ -693,6 +693,12 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1797364256426,
+    "t": "Atendemos nuevo caso de estomatitis papular bovina en Sonora",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/atendemos-nuevo-caso-de-estomatitis-papular-bovina-en-sonora?idiom=es"
+   },
+   {
     "det": 1796852464636,
     "t": "Alerta de comercialización de medicamentos antirrábicos irregulares",
     "ts": null,
@@ -791,6 +797,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "atendemos-nuevo-caso-de-estomatitis-papular-bovina-en-sonora",
    "alerta-de-comercializacion-de-medicamentos-antirrabicos-irregulares",
    "descartamos-enfermedad-exotica-en-agua-prieta-sonora",
    "activamos-protocolo-para-identificar-origen-de-lesiones-vesiculares-en-becerro-en-estacion-cuarentenaria-de-agua-prieta-sonora",
