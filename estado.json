@@ -814,6 +814,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797358261582,
+    "t": "Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation",
+    "ts": 1797357490000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/"
+   },
+   {
     "det": 1797352555180,
     "t": "The Trump Route for International Peace and Prosperity Accords Declaration",
     "ts": 1797350853000,
@@ -986,16 +992,11 @@
     "t": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
     "ts": 1796680171000,
     "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/"
-   },
-   {
-    "det": 1796605259573,
-    "t": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
-    "ts": 1796600510000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation",
    "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration",
    "https://www.whitehouse.gov/releases/2026/12/winning-on-every-front-president-trump-secures-the-border-drains-the-swamp-and-delivers-relief-at-the-pump",
    "https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal",
