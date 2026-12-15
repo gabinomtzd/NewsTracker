@@ -814,6 +814,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797363654989,
+    "t": "Doral Declaration",
+    "ts": 1797363250000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+   },
+   {
     "det": 1797361854561,
     "t": "Newsom’s Gutless Mercy-for-Killers Scheme Rebuked by California Supreme Court",
     "ts": 1797361261000,
@@ -986,16 +992,11 @@
     "t": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
     "ts": 1796758068000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/"
-   },
-   {
-    "det": null,
-    "t": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
-    "ts": 1796751473000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration",
    "https://www.whitehouse.gov/releases/2026/12/newsoms-gutless-mercy-for-killers-scheme-rebuked-by-california-supreme-court",
    "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation",
    "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration",
