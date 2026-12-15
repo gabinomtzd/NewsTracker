@@ -471,6 +471,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1797368763791,
+    "t": "Treasury International Capital Data for October",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0712/"
+   },
+   {
     "det": 1797350459544,
     "t": "Treasury Targets Enablers of Human Trafficking and Scam Compounds",
     "ts": null,
@@ -643,16 +649,11 @@
     "t": "Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0683/"
-   },
-   {
-    "det": null,
-    "t": "Treasury, IRS Announce Opportunity Zones Designations for Over 6,500 Communities Across America",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0682/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "sb0712",
    "sb0711",
    "sb0710",
    "sb0709",
