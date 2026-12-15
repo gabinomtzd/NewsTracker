@@ -479,16 +479,16 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
-    "det": 1797368763791,
-    "t": "Treasury International Capital Data for October",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0712/"
-   },
-   {
     "det": 1797378056028,
     "t": "READOUT: Secretary Bessent’s Meeting with Argentina Minister of Economy Luis Caputo",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0713/"
+   },
+   {
+    "det": 1797368763791,
+    "t": "Treasury International Capital Data for October",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0712/"
    },
    {
     "det": 1797350459544,
@@ -661,8 +661,8 @@
   ],
   "uv": 3,
   "vistos": [
-   "sb0712",
    "sb0713",
+   "sb0712",
    "sb0711",
    "sb0710",
    "sb0709",
