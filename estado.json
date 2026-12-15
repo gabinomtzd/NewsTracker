@@ -807,6 +807,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797352555180,
+    "t": "The Trump Route for International Peace and Prosperity Accords Declaration",
+    "ts": 1797350853000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/"
+   },
+   {
     "det": 1797282357958,
     "t": "Winning on Every Front: President Trump Secures the Border, Drains the Swamp, and Delivers Relief at the Pump",
     "ts": 1797282144000,
@@ -979,16 +985,11 @@
     "t": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
     "ts": 1796600510000,
     "u": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/"
-   },
-   {
-    "det": 1796522456579,
-    "t": "President Trump Delivers Historic Investment in American Technological Dominance",
-    "ts": 1796522130000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration",
    "https://www.whitehouse.gov/releases/2026/12/winning-on-every-front-president-trump-secures-the-border-drains-the-swamp-and-delivers-relief-at-the-pump",
    "https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers",
