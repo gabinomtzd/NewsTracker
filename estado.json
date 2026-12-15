@@ -4,8 +4,14 @@
   "nombre": "SHCP - Prensa",
   "ultimas": [
    {
+    "det": 1797353160171,
+    "t": "Comunicado No. 105",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/comunicado-no-105?idiom=es"
+   },
+   {
     "det": 1797343261194,
-    "t": "Comunicado No. 104",
+    "t": "Comunicado No. 104 La UIF informa sobre las solicitudes de inclusión a la LPB de la Auditoría Superior de la Federación",
     "ts": null,
     "u": "https://www.gob.mx/shcp/prensa/comunicado-no-104-443356?idiom=es"
    },
@@ -90,6 +96,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "comunicado-no-105",
    "comunicado-no-104-443356",
    "comunicado-no-103",
    "comunicado-no-102-443149",
