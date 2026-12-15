@@ -4,6 +4,12 @@
   "nombre": "SHCP - Prensa",
   "ultimas": [
    {
+    "det": 1797371768055,
+    "t": "Nota informativa",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/nota-informativa-443404?idiom=es"
+   },
+   {
     "det": 1797353160171,
     "t": "Comunicado No. 105",
     "ts": null,
@@ -96,6 +102,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "nota-informativa-443404",
    "comunicado-no-105",
    "comunicado-no-104-443356",
    "comunicado-no-103",
