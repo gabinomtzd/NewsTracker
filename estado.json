@@ -485,6 +485,12 @@
     "u": "https://home.treasury.gov/news/press-releases/sb0712/"
    },
    {
+    "det": 1797378056028,
+    "t": "READOUT: Secretary Bessent’s Meeting with Argentina Minister of Economy Luis Caputo",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0713/"
+   },
+   {
     "det": 1797350459544,
     "t": "Treasury Targets Enablers of Human Trafficking and Scam Compounds",
     "ts": null,
@@ -651,17 +657,12 @@
     "t": "READOUT: Secretary of the Treasury Scott Bessent’s Call with China’s Vice Premier He Lifeng",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0684/"
-   },
-   {
-    "det": null,
-    "t": "Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0683/"
    }
   ],
   "uv": 3,
   "vistos": [
    "sb0712",
+   "sb0713",
    "sb0711",
    "sb0710",
    "sb0709",
@@ -830,6 +831,12 @@
   "fallos": 0,
   "nombre": "Casa Blanca - News",
   "ultimas": [
+   {
+    "det": 1797378055475,
+    "t": "Defend Our Nation, Protect our Troops, and Secure Our Homeland: The Time to Reauthorize FISA Section 702 Is Now",
+    "ts": 1797376639000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now/"
+   },
    {
     "det": 1797367255144,
     "t": "Presidential Message on Bill of Rights Day",
@@ -1003,16 +1010,11 @@
     "t": "President Trump Ends Biden’s Race-Based Contracting Racket",
     "ts": 1796849113000,
     "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket/"
-   },
-   {
-    "det": 1796848556489,
-    "t": "Congressional Bills H.R. 973, H.R. 1190, H.R. 2478, H.R. 5235, H.R. 9496, and H.R. 1155 Signed into Law",
-    "ts": 1796847356000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel",
    "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration",
