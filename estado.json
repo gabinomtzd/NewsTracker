@@ -480,6 +480,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1797429669611,
+    "t": "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0715/"
+   },
+   {
     "det": 1797427856697,
     "t": "READOUT: Secretary Bessent’s Meeting with French President Emmanuel Macron",
     "ts": null,
@@ -652,16 +658,11 @@
     "t": "Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0686/"
-   },
-   {
-    "det": null,
-    "t": "Operation Economic Outcast Severs MEXC Global’s Access to the U.S. Financial System",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0685/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "sb0715",
    "sb0714",
    "sb0713",
    "sb0712",
