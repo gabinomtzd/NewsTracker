@@ -833,6 +833,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797426059884,
+    "t": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law",
+    "ts": 1797423123000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/"
+   },
+   {
     "det": 1797393075088,
     "t": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
     "ts": 1797391242000,
@@ -1005,16 +1011,11 @@
     "t": "Fact Sheet: President Donald J. Trump Establishes The National Compact to Defeat Violent Crime",
     "ts": 1796919260000,
     "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/"
-   },
-   {
-    "det": null,
-    "t": "Providing An Order Of Succession Within The Department of Justice",
-    "ts": 1796850473000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law",
    "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america",
    "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day",
