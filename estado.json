@@ -480,6 +480,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1797427856697,
+    "t": "READOUT: Secretary Bessent’s Meeting with French President Emmanuel Macron",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0714/"
+   },
+   {
     "det": 1797378056028,
     "t": "READOUT: Secretary Bessent’s Meeting with Argentina Minister of Economy Luis Caputo",
     "ts": null,
@@ -652,16 +658,11 @@
     "t": "Operation Economic Outcast Severs MEXC Global’s Access to the U.S. Financial System",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0685/"
-   },
-   {
-    "det": null,
-    "t": "READOUT: Secretary of the Treasury Scott Bessent’s Call with China’s Vice Premier He Lifeng",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0684/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "sb0714",
    "sb0713",
    "sb0712",
    "sb0711",
