@@ -832,6 +832,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797393075088,
+    "t": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
+    "ts": 1797391242000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/"
+   },
+   {
     "det": 1797378055475,
     "t": "Defend Our Nation, Protect our Troops, and Secure Our Homeland: The Time to Reauthorize FISA Section 702 Is Now",
     "ts": 1797376639000,
@@ -1004,16 +1010,11 @@
     "t": "Providing An Order Of Succession Within The Department of Justice",
     "ts": 1796850473000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/"
-   },
-   {
-    "det": null,
-    "t": "President Trump Ends Biden’s Race-Based Contracting Racket",
-    "ts": 1796849113000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america",
    "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel",
