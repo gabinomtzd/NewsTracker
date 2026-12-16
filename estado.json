@@ -838,6 +838,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797444654687,
+    "t": "“Time Has Now Run Out” – DNI Jay Clayton Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool",
+    "ts": 1797442885000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/"
+   },
+   {
     "det": 1797426059884,
     "t": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law",
     "ts": 1797423123000,
@@ -1010,16 +1016,11 @@
     "t": "Establishing the National Compact to Defeat Violent Crime",
     "ts": 1796919268000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/"
-   },
-   {
-    "det": null,
-    "t": "Fact Sheet: President Donald J. Trump Establishes The National Compact to Defeat Violent Crime",
-    "ts": 1796919260000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law",
    "https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america",
    "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now",
