@@ -480,6 +480,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1797435057360,
+    "t": "Treasury Announces Draft IRA Provider Criteria For TrumpIRA.gov",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0717/"
+   },
+   {
     "det": 1797433255212,
     "t": "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States",
     "ts": null,
@@ -652,16 +658,11 @@
     "t": "Remarks from Secretary of the Treasury Scott Bessent at the National Committee on U.S.-China Relations Gala",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0688/"
-   },
-   {
-    "det": null,
-    "t": "FATF Recognizes Effectiveness of U.S. AML/CFT System, Advances Key Illicit Finance Initiatives",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0687/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "sb0717",
    "sb0716",
    "sb0715",
    "sb0714",
