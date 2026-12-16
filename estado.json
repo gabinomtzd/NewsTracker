@@ -480,6 +480,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1797433255212,
+    "t": "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0716/"
+   },
+   {
     "det": 1797429669611,
     "t": "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
     "ts": null,
@@ -652,16 +658,11 @@
     "t": "FATF Recognizes Effectiveness of U.S. AML/CFT System, Advances Key Illicit Finance Initiatives",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0687/"
-   },
-   {
-    "det": null,
-    "t": "Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0686/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "sb0716",
    "sb0715",
    "sb0714",
    "sb0713",
