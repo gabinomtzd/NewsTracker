@@ -839,6 +839,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797462684583,
+    "t": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE",
+    "ts": 1797461628000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/"
+   },
+   {
     "det": 1797453654917,
     "t": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
     "ts": 1797453000000,
@@ -1011,16 +1017,11 @@
     "t": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief",
     "ts": 1796935277000,
     "u": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/"
-   },
-   {
-    "det": null,
-    "t": "Congressional Bill H.R. 4624 Signed into Law",
-    "ts": 1796934383000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade",
    "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami",
    "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law",
