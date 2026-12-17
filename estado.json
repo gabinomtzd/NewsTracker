@@ -719,6 +719,12 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1797539455407,
+    "t": "¡Bienvenidos a México!",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/bienvenidos-a-mexico-443524?idiom=es"
+   },
+   {
     "det": 1797364256426,
     "t": "Atendemos nuevo caso de estomatitis papular bovina en Sonora",
     "ts": null,
@@ -823,6 +829,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "bienvenidos-a-mexico-443524",
    "atendemos-nuevo-caso-de-estomatitis-papular-bovina-en-sonora",
    "alerta-de-comercializacion-de-medicamentos-antirrabicos-irregulares",
    "descartamos-enfermedad-exotica-en-agua-prieta-sonora",
