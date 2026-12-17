@@ -854,6 +854,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797543960078,
+    "t": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
+    "ts": 1797542236000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/"
+   },
+   {
     "det": 1797529259247,
     "t": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
     "ts": 1797523325000,
@@ -1026,16 +1032,11 @@
     "t": "President Trump Scores Major Wins for the American People in a Week of Bold Action",
     "ts": 1797018146000,
     "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/"
-   },
-   {
-    "det": null,
-    "t": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country",
-    "ts": 1796938748000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more",
    "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed",
    "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade",
