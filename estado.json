@@ -840,6 +840,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797487259105,
+    "t": "Congressional Bill H.R. 185 Vetoed",
+    "ts": 1797483516000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
+   },
+   {
     "det": 1797462684583,
     "t": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE",
     "ts": 1797461628000,
@@ -1012,16 +1018,11 @@
     "t": "Protecting Americans from Foreign Extremism",
     "ts": 1796938109000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/"
-   },
-   {
-    "det": null,
-    "t": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief",
-    "ts": 1796935277000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed",
    "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade",
    "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami",
    "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool",
