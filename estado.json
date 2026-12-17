@@ -847,6 +847,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797523854678,
+    "t": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
+    "ts": 1797523325000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/"
+   },
+   {
     "det": 1797487259105,
     "t": "Congressional Bill H.R. 185 Vetoed",
     "ts": 1797483516000,
@@ -1019,16 +1025,11 @@
     "t": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country",
     "ts": 1796938748000,
     "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/"
-   },
-   {
-    "det": null,
-    "t": "Protecting Americans from Foreign Extremism",
-    "ts": 1796938109000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed",
    "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade",
    "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami",
