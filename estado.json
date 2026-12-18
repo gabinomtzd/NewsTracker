@@ -4,6 +4,12 @@
   "nombre": "SHCP - Prensa",
   "ultimas": [
    {
+    "det": 1797626185485,
+    "t": "Nota informativa",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/nota-informativa-443603?idiom=es"
+   },
+   {
     "det": 1797609965730,
     "t": "Comunicado No. 108",
     "ts": null,
@@ -120,6 +126,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "nota-informativa-443603",
    "comunicado-no-108",
    "comunicado-no-107",
    "comunicado-no-106-mexico-concluye-favorablemente-la-evaluacion-mutua-del-gafi-y-reafirma-su-compromiso-contra-el-lavado-de-dinero",
