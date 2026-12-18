@@ -372,6 +372,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-announces-5-9-billion-in-commercial-deals-and-commitments-at-the-u-s-africa-business-summit",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/qatar-national-day-2",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/niger-national-day",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/congratulating-dominicas-prime-minister-skerrit-of-dominica",
@@ -863,6 +864,12 @@
     "u": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/"
    },
    {
+    "det": 1797607874254,
+    "t": "Presidential Message on Wright Brothers Day",
+    "ts": 1797526800000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/"
+   },
+   {
     "det": 1797529259247,
     "t": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
     "ts": 1797523325000,
@@ -1029,17 +1036,12 @@
     "t": "AMERICA’S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others",
     "ts": 1797023552000,
     "u": "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/"
-   },
-   {
-    "det": 1797019856798,
-    "t": "President Trump Scores Major Wins for the American People in a Week of Bold Action",
-    "ts": 1797018146000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/"
    }
   ],
   "uv": 3,
   "vistos": [
    "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more",
+   "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2",
    "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed",
    "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade",
