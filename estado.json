@@ -878,6 +878,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797623160588,
+    "t": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
+    "ts": 1797622783000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/"
+   },
+   {
     "det": 1797543960078,
     "t": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
     "ts": 1797542236000,
@@ -1050,16 +1056,11 @@
     "t": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
     "ts": 1797024449000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
-   },
-   {
-    "det": 1797024665979,
-    "t": "AMERICA’S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others",
-    "ts": 1797023552000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals",
    "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2",
    "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights",
