@@ -886,6 +886,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797636066505,
+    "t": "25 America First Wins This Week",
+    "ts": 1797635483000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/"
+   },
+   {
     "det": 1797623160588,
     "t": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
     "ts": 1797622783000,
@@ -1058,16 +1064,11 @@
     "t": "National Security Presidential Memorandum/NSPM-19",
     "ts": 1797024970000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
-   },
-   {
-    "det": null,
-    "t": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
-    "ts": 1797024449000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week",
    "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals",
    "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2",
