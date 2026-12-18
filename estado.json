@@ -513,6 +513,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1797620762315,
+    "t": "FinCEN Analysis Reveals $319 Billion Linked to Identity-Related Suspicious Activity",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0718/"
+   },
+   {
     "det": 1797435057360,
     "t": "Treasury Announces Draft IRA Provider Criteria For TrumpIRA.gov",
     "ts": null,
@@ -685,16 +691,11 @@
     "t": "Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0689/"
-   },
-   {
-    "det": null,
-    "t": "Remarks from Secretary of the Treasury Scott Bessent at the National Committee on U.S.-China Relations Gala",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0688/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "sb0718",
    "sb0717",
    "sb0716",
    "sb0715",
