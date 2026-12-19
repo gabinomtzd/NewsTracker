@@ -887,12 +887,6 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
-    "det": 1797646556982,
-    "t": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
-    "ts": 1797646338000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/"
-   },
-   {
     "det": 1797636066505,
     "t": "25 America First Wins This Week",
     "ts": 1797635483000,
@@ -1065,11 +1059,16 @@
     "t": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
     "ts": 1797025050000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/"
+   },
+   {
+    "det": null,
+    "t": "National Security Presidential Memorandum/NSPM-19",
+    "ts": 1797024970000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
    }
   ],
   "uv": 3,
   "vistos": [
-   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals",
    "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week",
    "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals",
    "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more",
@@ -1100,6 +1099,7 @@
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence",
    "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals",
    "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026",
    "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action",
