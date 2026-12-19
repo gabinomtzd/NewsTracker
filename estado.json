@@ -888,6 +888,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797714063874,
+    "t": "Trump Administration Ends the Refugee Status of Somali Nationals",
+    "ts": 1797711063000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/"
+   },
+   {
     "det": null,
     "t": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
     "ts": 1797646338000,
@@ -1060,16 +1066,11 @@
     "t": "Fact Sheet: President Donald J. Trump Strengthens American Cybersecurity in the Era of Super Intelligence",
     "ts": 1797028440000,
     "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/"
-   },
-   {
-    "det": 1797026753919,
-    "t": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
-    "ts": 1797025050000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals",
    "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week",
    "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals",
