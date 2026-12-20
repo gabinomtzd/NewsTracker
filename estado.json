@@ -890,6 +890,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797807669534,
+    "t": "President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories",
+    "ts": 1797804783000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/"
+   },
+   {
     "det": 1797714063874,
     "t": "Trump Administration Ends the Refugee Status of Somali Nationals",
     "ts": 1797711063000,
@@ -1062,16 +1068,11 @@
     "t": "Presidential Message on the Feast of Our Lady of Guadalupe",
     "ts": 1797095340000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/"
-   },
-   {
-    "det": 1797365441550,
-    "t": "Fact Sheet: President Donald J. Trump Strengthens American Cybersecurity in the Era of Super Intelligence",
-    "ts": 1797028440000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories",
    "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals",
    "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week",
