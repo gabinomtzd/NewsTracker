@@ -1257,6 +1257,12 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1797888678814,
+    "t": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
+    "ts": 1797888560000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/"
+   },
+   {
     "det": 1797363353616,
     "t": "Doral Declaration",
     "ts": 1797363250000,
@@ -1429,16 +1435,11 @@
     "t": "National Seafood Month, 2026",
     "ts": 1792702282000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/10/national-seafood-month-2026/"
-   },
-   {
-    "det": null,
-    "t": "DECREASING HOUSING COSTS FOR THE AMERICAN PEOPLE",
-    "ts": 1792702118000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/10/decreasing-housing-costs-for-the-american-people/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states",
    "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration",
    "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration",
    "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
