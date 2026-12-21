@@ -890,6 +890,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1797818462635,
+    "t": "Presidential Message on the Seventh Birthday of the United States Space Force",
+    "ts": 1797817366000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/"
+   },
+   {
     "det": 1797807669534,
     "t": "President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories",
     "ts": 1797804783000,
@@ -1062,16 +1068,11 @@
     "t": "Congressional Bill H.R. 1520 Signed into Law",
     "ts": 1797097898000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
-   },
-   {
-    "det": 1797098461809,
-    "t": "Presidential Message on the Feast of Our Lady of Guadalupe",
-    "ts": 1797095340000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories",
    "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals",
