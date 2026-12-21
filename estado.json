@@ -766,6 +766,12 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1797897361476,
+    "t": "Capacitamos a más de 250 personas para fortalecer sanidad e inocuidad del aguacate",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/capacitamos-a-mas-de-250-personas-para-fortalecer-sanidad-e-inocuidad-del-aguacate?idiom=es"
+   },
+   {
     "det": 1797883259238,
     "t": "Productores de jobo y mamey podrán exportar a Estados Unidos en 2027",
     "ts": null,
@@ -882,6 +888,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "capacitamos-a-mas-de-250-personas-para-fortalecer-sanidad-e-inocuidad-del-aguacate",
    "productores-de-jobo-y-mamey-podran-exportar-a-estados-unidos-en-2027",
    "bienvenidos-a-mexico-443524",
    "atendemos-nuevo-caso-de-estomatitis-papular-bovina-en-sonora",
