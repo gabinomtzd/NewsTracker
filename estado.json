@@ -901,12 +901,6 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
-    "det": 1797891368479,
-    "t": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
-    "ts": 1797890400000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/"
-   },
-   {
     "det": 1797889558989,
     "t": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
     "ts": 1797888560000,
@@ -1079,11 +1073,16 @@
     "t": "President Trump’s Strong Leadership Delivers Historic Red Tape Cuts and Extraordinary Growth",
     "ts": 1797274633000,
     "u": "https://www.whitehouse.gov/releases/2026/12/president-trumps-strong-leadership-delivers-historic-red-tape-cuts-and-extraordinary-growth/"
+   },
+   {
+    "det": null,
+    "t": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes",
+    "ts": 1797271624000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/"
    }
   ],
   "uv": 3,
   "vistos": [
-   "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact",
    "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states",
    "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force",
@@ -1114,6 +1113,7 @@
    "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade",
    "https://www.whitehouse.gov/releases/2026/12/president-trumps-strong-leadership-delivers-historic-red-tape-cuts-and-extraordinary-growth",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes",
+   "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe",
