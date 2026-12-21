@@ -758,6 +758,12 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1797883259238,
+    "t": "Productores de jobo y mamey podrán exportar a Estados Unidos en 2027",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/productores-de-jobo-y-mamey-podran-exportar-a-estados-unidos-en-2027?idiom=es"
+   },
+   {
     "det": 1797539455407,
     "t": "¡Bienvenidos a México!",
     "ts": null,
@@ -868,6 +874,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "productores-de-jobo-y-mamey-podran-exportar-a-estados-unidos-en-2027",
    "bienvenidos-a-mexico-443524",
    "atendemos-nuevo-caso-de-estomatitis-papular-bovina-en-sonora",
    "alerta-de-comercializacion-de-medicamentos-antirrabicos-irregulares",
