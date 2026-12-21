@@ -4,6 +4,12 @@
   "nombre": "SHCP - Prensa",
   "ultimas": [
    {
+    "det": 1797894663910,
+    "t": "El Consejo de Estabilidad del Sistema Financiero actualiza su balance de riesgos",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/el-consejo-de-estabilidad-del-stabilidad-del-sistema-financiero-actualiza-su-balance-de-riesgos?idiom=es"
+   },
+   {
     "det": 1797626185485,
     "t": "Nota informativa",
     "ts": null,
@@ -126,6 +132,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "el-consejo-de-estabilidad-del-stabilidad-del-sistema-financiero-actualiza-su-balance-de-riesgos",
    "nota-informativa-443603",
    "comunicado-no-108",
    "comunicado-no-107",
