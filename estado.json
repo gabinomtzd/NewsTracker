@@ -526,6 +526,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1797869177623,
+    "t": "Treasury Takes Final Step to Begin Whistleblower Awards",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0719/"
+   },
+   {
     "det": 1797620762315,
     "t": "FinCEN Analysis Reveals $319 Billion Linked to Identity-Related Suspicious Activity",
     "ts": null,
@@ -698,16 +704,11 @@
     "t": "Treasury, IRS Issue Final Rules to Help Hardworking Americans Build a Financially Secure Retirement",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0690/"
-   },
-   {
-    "det": null,
-    "t": "Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0689/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "sb0719",
    "sb0718",
    "sb0717",
    "sb0716",
