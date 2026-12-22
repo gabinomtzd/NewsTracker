@@ -921,6 +921,12 @@
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/"
    },
    {
+    "det": 1797970280016,
+    "t": "Fact Sheet: President Donald J. Trump Adjusts Imports of Anthracite Coal into the United States",
+    "ts": 1797889740000,
+    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-adjusts-imports-of-anthracite-coal-into-the-united-states/"
+   },
+   {
     "det": 1797889558989,
     "t": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
     "ts": 1797888560000,
@@ -1087,17 +1093,12 @@
     "t": "Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade",
     "ts": 1797281783000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
-   },
-   {
-    "det": 1797275154591,
-    "t": "President Trump’s Strong Leadership Delivers Historic Red Tape Cuts and Extraordinary Growth",
-    "ts": 1797274633000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/president-trumps-strong-leadership-delivers-historic-red-tape-cuts-and-extraordinary-growth/"
    }
   ],
   "uv": 3,
   "vistos": [
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact",
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-adjusts-imports-of-anthracite-coal-into-the-united-states",
    "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states",
    "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force",
