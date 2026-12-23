@@ -1,6 +1,6 @@
 {
  "13eb32c688": {
-  "fallos": 0,
+  "fallos": 1,
   "nombre": "SHCP - Prensa",
   "ultimas": [
    {
@@ -768,7 +768,7 @@
   ]
  },
  "822c5b1db9": {
-  "fallos": 0,
+  "fallos": 1,
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
@@ -920,6 +920,24 @@
   "fallos": 0,
   "nombre": "Casa Blanca - News",
   "ultimas": [
+   {
+    "det": 1798064462512,
+    "t": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture",
+    "ts": 1798063885000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/"
+   },
+   {
+    "det": 1798064461512,
+    "t": "Fact Sheet: President Donald J. Trump Protects the Integrity of the Supplemental Nutrition Assistance Program",
+    "ts": 1798063617000,
+    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/"
+   },
+   {
+    "det": 1798064460512,
+    "t": "Fact Sheet: President Donald J. Trump Signs the Farm Bill into Law",
+    "ts": 1798063471000,
+    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"
+   },
    {
     "det": null,
     "t": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
@@ -1081,28 +1099,13 @@
     "t": "Winning on Every Front: President Trump Secures the Border, Drains the Swamp, and Delivers Relief at the Pump",
     "ts": 1797282144000,
     "u": "https://www.whitehouse.gov/releases/2026/12/winning-on-every-front-president-trump-secures-the-border-drains-the-swamp-and-delivers-relief-at-the-pump/"
-   },
-   {
-    "det": 1797282356958,
-    "t": "Memorandum of Understanding Between The Government of the United States of America and the Government of the Argentine Republic Regarding the Technology Prosper",
-    "ts": 1797281865000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal/"
-   },
-   {
-    "det": 1797282355958,
-    "t": "Fact Sheet: President Donald J. Trump Bolsters United States’ Economic Relationship with Vietnam in Historic Trade Deal, Strengthening American Workers",
-    "ts": 1797281860000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
-   },
-   {
-    "det": 1797282354958,
-    "t": "Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade",
-    "ts": 1797281783000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture",
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program",
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-adjusts-imports-of-anthracite-coal-into-the-united-states",
    "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states",
@@ -1762,7 +1765,7 @@
   ]
  },
  "e1650acf25": {
-  "fallos": 1,
+  "fallos": 2,
   "nombre": "Secretaría de Economía - Prensa",
   "ultimas": [
    {
