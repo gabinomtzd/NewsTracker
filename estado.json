@@ -921,6 +921,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1798066262450,
+    "t": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+    "ts": 1798066028000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/"
+   },
+   {
     "det": 1798065958915,
     "t": "Congressional Bill H.R. 11270 Signed into Law",
     "ts": 1798065479000,
@@ -1093,16 +1099,11 @@
     "t": "Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation",
     "ts": 1797357490000,
     "u": "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/"
-   },
-   {
-    "det": 1797352555180,
-    "t": "The Trump Route for International Peace and Prosperity Accords Declaration",
-    "ts": 1797350853000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program",
@@ -1285,6 +1286,12 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1798066263924,
+    "t": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+    "ts": 1798066028000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/"
+   },
+   {
     "det": 1797888678814,
     "t": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
     "ts": 1797888560000,
@@ -1457,16 +1464,11 @@
     "t": "FURTHER MODIFYING THE SCOPE OF PRODUCTS OF CANADA SUBJECT TO THE ADDITIONAL DUTIES IMPOSED TO OFFSET CANADIAN DISCRIMINATION AGAINST THE COMMERCE OF THE UNITED ",
     "ts": 1792785069000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles/"
-   },
-   {
-    "det": null,
-    "t": "National Seafood Month, 2026",
-    "ts": 1792702282000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/10/national-seafood-month-2026/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program",
    "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states",
    "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration",
    "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration",
