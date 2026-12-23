@@ -1,6 +1,6 @@
 {
  "13eb32c688": {
-  "fallos": 1,
+  "fallos": 0,
   "nombre": "SHCP - Prensa",
   "ultimas": [
    {
@@ -768,7 +768,7 @@
   ]
  },
  "822c5b1db9": {
-  "fallos": 1,
+  "fallos": 2,
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
@@ -1765,7 +1765,7 @@
   ]
  },
  "e1650acf25": {
-  "fallos": 2,
+  "fallos": 0,
   "nombre": "Secretaría de Economía - Prensa",
   "ultimas": [
    {
