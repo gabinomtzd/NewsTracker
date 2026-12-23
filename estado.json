@@ -539,6 +539,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1798050661715,
+    "t": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0721/"
+   },
+   {
     "det": 1797888979555,
     "t": "Treasury, IRS Issue Final Rules to Protect Refundable Tax Credits from Abuse by Illegal Aliens",
     "ts": null,
@@ -711,16 +717,11 @@
     "t": "Operation Economic Outcast Targets Iran’s Proxy Networks",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0692/"
-   },
-   {
-    "det": 1794931571231,
-    "t": "FinCEN Issues Proposed Rule to Strengthen Customer Due Diligence Requirements for Covered Financial Institutions",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0691/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "sb0721",
    "sb0720",
    "sb0719",
    "sb0718",
