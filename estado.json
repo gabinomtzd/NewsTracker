@@ -921,6 +921,18 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1798069276648,
+    "t": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+    "ts": 1798068527000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
+   },
+   {
+    "det": 1798069275648,
+    "t": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
+    "ts": 1798068306000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/"
+   },
+   {
     "det": null,
     "t": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
     "ts": 1798066028000,
@@ -1087,22 +1099,12 @@
     "t": "Doral Declaration",
     "ts": 1797363250000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
-   },
-   {
-    "det": 1797361854561,
-    "t": "Newsom’s Gutless Mercy-for-Killers Scheme Rebuked by California Supreme Court",
-    "ts": 1797361261000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/newsoms-gutless-mercy-for-killers-scheme-rebuked-by-california-supreme-court/"
-   },
-   {
-    "det": 1797358261582,
-    "t": "Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation",
-    "ts": 1797357490000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
+   "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research",
    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture",
