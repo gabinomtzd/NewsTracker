@@ -73,10 +73,12 @@
       "Mexican",
       "screwworm",
       "New World screwworm",
+      "Screwworm",
       "USMCA",
       "cattle",
       "tariff",
-      "tariffs"
+      "tariffs",
+      "border",
     ]
   },
   {
@@ -88,7 +90,9 @@
     "filtro": [
       "Mexico",
       "Mexican",
-      "USMCA"
+      "USMCA",
+      "Canada",
+      "Canadian"
     ]
   },
   {
@@ -101,7 +105,9 @@
     "filtro": [
       "Mexico",
       "Mexican",
-      "USMCA"
+      "USMCA",
+      "Canadian",
+      "Canada"
     ]
   },
   {
@@ -116,7 +122,8 @@
       "New World screwworm",
       "cattle",
       "livestock",
-      "bison"
+      "bison",
+      "Border"
     ],
     "patron_enlace": "/news/(agency-announcements|program-updates)/[^/?#]+",
     "id_regex": "/news/(?:agency-announcements|program-updates)/([^/?#]+)"
@@ -129,7 +136,8 @@
     "filtro": [
       "Mexico",
       "Mexican",
-      "USMCA"
+      "USMCA",
+      "CFE",
     ]
   },
   {
