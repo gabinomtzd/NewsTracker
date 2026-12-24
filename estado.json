@@ -956,7 +956,6 @@
   "ultimas": [],
   "uv": 3,
   "vistos": [
-   "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
    "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
    "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
    "https://www.energy.gov/articles/trump-administration-keeps-colorado-coal-fired-electric-generating-unit-available-mitigate",
@@ -965,7 +964,9 @@
    "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
    "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
    "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
-   "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online"
+   "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
+   "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
+   "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric"
   ]
  },
  "8e475f20a0": {
@@ -1684,7 +1685,7 @@
   ]
  },
  "c71cc0129b": {
-  "fallos": 1,
+  "fallos": 2,
   "nombre": "APHIS (USDA) - Anuncios",
   "vistos": []
  },
