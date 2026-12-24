@@ -1,4 +1,36 @@
 {
+ "07b30a5bcf": {
+  "fallos": 0,
+  "nombre": "APHIS (USDA) - Anuncios",
+  "ultimas": [
+   {
+    "det": null,
+    "t": "USDA Announces Site Location for New World Screwworm Sterile Insect Dispersal Facility in Douglas, Arizona",
+    "ts": null,
+    "u": "https://www.aphis.usda.gov/news/agency-announcements/usda-announces-site-location-new-world-screwworm-sterile-insect-dispersal"
+   },
+   {
+    "det": null,
+    "t": "APHIS Announces Plans to Reopen Del Rio Port to Cattle Trade on January 25",
+    "ts": null,
+    "u": "https://www.aphis.usda.gov/news/agency-announcements/aphis-announces-plans-reopen-del-rio-port-cattle-trade-january-25"
+   },
+   {
+    "det": null,
+    "t": "United States and Mexico Strengthen Joint Effort to Eradicate New World Screwworm",
+    "ts": null,
+    "u": "https://www.aphis.usda.gov/news/agency-announcements/united-states-mexico-strengthen-joint-effort-eradicate-new-world"
+   }
+  ],
+  "uv": 3,
+  "vistos": [
+   "usda-announces-site-location-new-world-screwworm-sterile-insect-dispersal",
+   "usda-issues-special-permit-santas-reindeer-ahead-holiday-journey",
+   "aphis-announces-plans-reopen-del-rio-port-cattle-trade-january-25",
+   "united-states-mexico-strengthen-joint-effort-eradicate-new-world",
+   "aphis-extends-comment-period-revised-chronic-wasting-disease-herd"
+  ]
+ },
  "13eb32c688": {
   "fallos": 0,
   "nombre": "SHCP - Prensa",
@@ -956,6 +988,7 @@
   "ultimas": [],
   "uv": 3,
   "vistos": [
+   "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
    "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
    "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
    "https://www.energy.gov/articles/trump-administration-keeps-colorado-coal-fired-electric-generating-unit-available-mitigate",
@@ -965,8 +998,7 @@
    "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
    "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
    "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
-   "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
-   "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric"
+   "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile"
   ]
  },
  "8e475f20a0": {
