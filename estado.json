@@ -36,6 +36,12 @@
   "nombre": "SHCP - Prensa",
   "ultimas": [
    {
+    "det": 1798154173493,
+    "t": "Comunicado No. 109 El Gobierno de México coordina acciones para normalizar el abasto y estabilizar los precios de productos agrícolas",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/comunicado-no-109-el-gobierno-de-mexico-coordina-acciones-para-normalizar-el-abasto-y-estabilizar-los-precios-de-productos-agricolas?idiom=es"
+   },
+   {
     "det": 1797894663910,
     "t": "El Consejo de Estabilidad del Sistema Financiero actualiza su balance de riesgos",
     "ts": null,
@@ -164,6 +170,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "comunicado-no-109-el-gobierno-de-mexico-coordina-acciones-para-normalizar-el-abasto-y-estabilizar-los-precios-de-productos-agricolas",
    "el-consejo-de-estabilidad-del-stabilidad-del-sistema-financiero-actualiza-su-balance-de-riesgos",
    "nota-informativa-443603",
    "comunicado-no-108",
@@ -324,7 +331,14 @@
  "271967b1a6": {
   "fallos": 0,
   "nombre": "USITC - News Releases",
-  "ultimas": [],
+  "ultimas": [
+   {
+    "det": null,
+    "t": "Fresh Mushrooms from Canada Injure U.S. Industry, Says USITC",
+    "ts": null,
+    "u": "https://www.usitc.gov/press_room/news_release/2026/er1218_69685.htm"
+   }
+  ],
   "uv": 3,
   "vistos": [
    "2026/er1223_69710",
@@ -466,6 +480,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-rok-foreign-minister-lim",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-deputy-secretary-landau-on-combatting-narcoterrorism-in-guatemala",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london",
    "https://www.state.gov/releases/office-of-the-spokesman/2026/12/on-the-death-of-mahmood-habibi",
@@ -838,6 +853,18 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1798154171736,
+    "t": "Retiramos cuarentena por influenza aviar en ocho municipios de Yucatán",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/retiramos-cuarentena-por-influenza-aviar-en-ocho-municipios-de-yucatan?idiom=es"
+   },
+   {
+    "det": 1798154170736,
+    "t": "Gestión de datos y uso de tecnología contra el GBG",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/gestion-de-datos-y-el-uso-de-tecnologia-contra-el-gbg?idiom=es"
+   },
+   {
     "det": 1797897361476,
     "t": "Capacitamos a más de 250 personas para fortalecer sanidad e inocuidad del aguacate",
     "ts": null,
@@ -960,6 +987,8 @@
   ],
   "uv": 3,
   "vistos": [
+   "retiramos-cuarentena-por-influenza-aviar-en-ocho-municipios-de-yucatan",
+   "gestion-de-datos-y-el-uso-de-tecnologia-contra-el-gbg",
    "capacitamos-a-mas-de-250-personas-para-fortalecer-sanidad-e-inocuidad-del-aguacate",
    "productores-de-jobo-y-mamey-podran-exportar-a-estados-unidos-en-2027",
    "bienvenidos-a-mexico-443524",
@@ -1005,6 +1034,30 @@
   "fallos": 0,
   "nombre": "Casa Blanca - News",
   "ultimas": [
+   {
+    "det": 1798154168002,
+    "t": "Presidential Message on Christmas",
+    "ts": 1798140879000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/"
+   },
+   {
+    "det": null,
+    "t": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+    "ts": 1798133400000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
+   },
+   {
+    "det": 1798154166002,
+    "t": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs",
+    "ts": 1798133400000,
+    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
+   },
+   {
+    "det": 1798154165002,
+    "t": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
+    "ts": 1798132727000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/"
+   },
    {
     "det": null,
     "t": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
@@ -1160,34 +1213,14 @@
     "t": "Defend Our Nation, Protect our Troops, and Secure Our Homeland: The Time to Reauthorize FISA Section 702 Is Now",
     "ts": 1797376639000,
     "u": "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now/"
-   },
-   {
-    "det": 1797367255144,
-    "t": "Presidential Message on Bill of Rights Day",
-    "ts": 1797365613000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/"
-   },
-   {
-    "det": null,
-    "t": "First Lady Melania Trump’s Fostering the Future Together’s G20 Leaders’ Summit Features Private Sector Tech Companies: Google, Zoom, Intel",
-    "ts": 1797365264000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/"
-   },
-   {
-    "det": 1797363654989,
-    "t": "Doral Declaration",
-    "ts": 1797363250000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
-   },
-   {
-    "det": null,
-    "t": "Newsom’s Gutless Mercy-for-Killers Scheme Rebuked by California Supreme Court",
-    "ts": 1797361261000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/newsoms-gutless-mercy-for-killers-scheme-rebuked-by-california-supreme-court/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995",
+   "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
+   "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law",
    "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research",
    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law",
@@ -1219,7 +1252,6 @@
    "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration",
    "https://www.whitehouse.gov/releases/2026/12/newsoms-gutless-mercy-for-killers-scheme-rebuked-by-california-supreme-court",
    "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation",
-   "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
    "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration",
    "https://www.whitehouse.gov/releases/2026/12/winning-on-every-front-president-trump-secures-the-border-drains-the-swamp-and-delivers-relief-at-the-pump",
    "https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal",
@@ -1372,6 +1404,12 @@
   "fallos": 0,
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
+   {
+    "det": null,
+    "t": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+    "ts": 1798133400000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
+   },
    {
     "det": null,
     "t": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
@@ -1545,16 +1583,11 @@
     "t": "THE AMERICAN DECLARATION OF FREEDOM IN SPACE",
     "ts": 1793742659000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/11/the-american-declaration-of-freedom-in-space/"
-   },
-   {
-    "det": null,
-    "t": "ADJUSTING IMPORTS OF ROBOTICS, INDUSTRIAL MACHINERY, AND THEIR PARTS AND COMPONENTS INTO THE UNITED STATES",
-    "ts": 1793217828000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
    "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research",
    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program",
    "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states",
@@ -1586,7 +1619,6 @@
    "https://www.whitehouse.gov/presidential-actions/2026/11/the-american-declaration-of-freedom-in-space",
    "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states",
    "https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles",
-   "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
    "https://www.whitehouse.gov/presidential-actions/2026/10/national-seafood-month-2026",
    "https://www.whitehouse.gov/presidential-actions/2026/10/decreasing-housing-costs-for-the-american-people",
    "https://www.whitehouse.gov/presidential-actions/2026/10/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-domestic-petroleum-production-refining-and-logistics-capacity-c139",
