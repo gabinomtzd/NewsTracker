@@ -160,6 +160,12 @@
   "nombre": "USDA - Latest News",
   "ultimas": [
    {
+    "det": 1798079158195,
+    "t": "USDA Announces Site Location for New World Screwworm Sterile Insect Dispersal Facility in Douglas, Arizona",
+    "ts": 1798037100000,
+    "u": "https://www.usda.gov/about-usda/news/press-releases/2026/12/23/usda-announces-site-location-new-world-screwworm-sterile-insect-dispersal-facility-douglas-arizona"
+   },
+   {
     "det": 1795626356400,
     "t": "Secretary of Agriculture Brooke Rollins’ Statement Following Successful Controlled Detonation at Iowa Army Ammunition, Showing Zero Initial Detections of Airbor",
     "ts": 1795626000000,
@@ -252,6 +258,16 @@
   ],
   "uv": 3,
   "vistos": [
+   "https://www.usda.gov/about-usda/news/press-releases/2026/12/23/statement-secretary-rollins-president-trump-signing-farm-food-and-national-security-act-2026-law",
+   "https://www.usda.gov/about-usda/news/press-releases/2026/12/23/usda-announces-site-location-new-world-screwworm-sterile-insect-dispersal-facility-douglas-arizona",
+   "https://www.usda.gov/about-usda/news/press-releases/2026/12/22/usda-announces-state-organic-certification-cost-share-application-deadline-proposes-mandatory-dairy",
+   "https://www.usda.gov/about-usda/news/press-releases/2026/12/21/icymi-secretary-rollins-joins-fox-news-discuss-historic-passage-farm-bill",
+   "https://www.usda.gov/about-usda/news/press-releases/2026/12/20/usda-welcomes-gregory-ibach-under-secretary-trade-and-foreign-agricultural-affairs",
+   "https://www.usda.gov/about-usda/news/press-releases/2026/12/18/usda-announces-rule-build-domestic-pipeline-ag-scientists",
+   "https://www.usda.gov/about-usda/news/press-releases/2026/12/18/secretary-rollins-celebrates-passage-farm-food-and-national-security-act-2026-delivers-certainty",
+   "https://www.usda.gov/about-usda/news/press-releases/2026/12/17/usda-releases-investigative-report-european-unions-unjustified-trade-barrier-american-agriculture",
+   "https://www.usda.gov/about-usda/news/press-releases/2026/12/14/usda-seeks-public-input-potential-changes-agricultural-report-release-schedules",
+   "https://www.usda.gov/about-usda/news/press-releases/2026/12/14/usda-nsf-provide-update-coyote-monogamy-research-project",
    "https://www.usda.gov/about-usda/news/press-releases/2026/11/25/secretary-agriculture-brooke-rollins-statement-following-successful-controlled-detonation-iowa-army",
    "https://www.usda.gov/about-usda/news/press-releases/2026/11/24/usda-announces-vendor-lineup-great-american-christmas-market",
    "https://www.usda.gov/about-usda/news/press-releases/2026/11/20/usda-puts-ranchers-first-brand-approval-securing-american-beef-herd-retention",
@@ -271,6 +287,24 @@
    "https://www.usda.gov/about-usda/news/press-releases/2026/10/27/usda-opens-new-research-facility-strengthen-water-efficiency-and-agricultural-productivity-southwest",
    "https://www.usda.gov/about-usda/news/press-releases/2026/10/26/usda-invest-57-million-boost-american-meat-processing-capacity-and-support-us-ranchers",
    "https://www.usda.gov/about-usda/news/press-releases/2026/10/26/usda-invests-over-325-million-42-projects-boost-farm-operations-and-conserve-natural-resources"
+  ]
+ },
+ "271967b1a6": {
+  "fallos": 0,
+  "nombre": "USITC - News Releases",
+  "ultimas": [],
+  "uv": 3,
+  "vistos": [
+   "2026/er1223_69710",
+   "2026/er1218_69685",
+   "2026/er1218_69690",
+   "2026/er1217_69681",
+   "2026/er1215_69676",
+   "2026/er1215_69674",
+   "2026/er1214_69669",
+   "2026/er1208_69625",
+   "2026/er1208_69615",
+   "2026/er1208_69624"
   ]
  },
  "28fe2077f8": {
@@ -916,6 +950,24 @@
    "mexico-libre-de-tres-principales-enfermedades-de-la-trucha-y-la-carpa"
   ]
  },
+ "82d35eceb9": {
+  "fallos": 0,
+  "nombre": "DOE (Energía EE.UU.) - Press Releases",
+  "ultimas": [],
+  "uv": 3,
+  "vistos": [
+   "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+   "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
+   "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
+   "https://www.energy.gov/articles/trump-administration-keeps-colorado-coal-fired-electric-generating-unit-available-mitigate",
+   "https://www.energy.gov/articles/trump-administration-keeps-indiana-coal-electric-generating-units-operating-support-grid",
+   "https://www.energy.gov/articles/energy-department-awards-70-million-rebuild-americas-critical-minerals-workforce",
+   "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
+   "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+   "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
+   "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online"
+  ]
+ },
  "8e475f20a0": {
   "fallos": 0,
   "nombre": "Casa Blanca - News",
@@ -1529,14 +1581,242 @@
    "https://www.whitehouse.gov/presidential-actions/2026/09/constitution-day-citizenship-day-and-constitution-week-2026"
   ]
  },
+ "987aafb80a": {
+  "fallos": 0,
+  "nombre": "SRE - Prensa",
+  "ultimas": [
+   {
+    "det": null,
+    "t": "México brinda protección consular a más de 195 mil personas mexicanas en Estados Unidos en 2026",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/mexico-brinda-proteccion-consular-a-mas-de-195-mil-personas-mexicanas-en-estados-unidos-en-2026?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "SRE y ASF suscriben líneas de acción en materia de fiscalización y rendición de cuentas",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/sre-y-asf-suscriben-lineas-de-accion-en-materia-de-fiscalizacion-y-rendicion-de-cuentas-443731?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "México expresa indignación por fallecimiento de connacional bajo custodia migratoria en Estados Unidos y solicita investigación exhaustiva",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/mexico-expresa-indignacion-por-fallecimiento-de-connacional-bajo-custodia-migratoria-en-estados-unidos-y-solicita-investigacion-exhaustiva?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "El Gobierno de México reconoce la decisión de revisar la investigación sobre la muerte del connacional Silverio Villegas González",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/el-gobierno-de-mexico-reconoce-la-decision-de-revisar-la-investigacion-sobre-la-muerte-del-connacional-silverio-villegas-gonzalez?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "México refrenda su vocación solidaria y de cooperación internacional a 15 años de la AMEXCID",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/mexico-refrenda-su-vocacion-solidaria-y-de-cooperacion-internacional-a-15-anos-de-la-amexcid?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "Celebran la Secretaría de Salud y el Instituto de Mexicanas y Mexicanos en el Exterior la XXIII Reunión Anual de las Ventanillas de Salud",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/celebran-la-secretaria-de-salud-y-el-instituto-de-mexicanas-y-mexicanos-en-el-exterior-la-xxiii-reunion-anual-de-las-ventanillas-de-salud?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "México se suma a la Coalición Internacional para Poner Fin a la Violencia contra las Mujeres y las Niñas",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/mexico-se-suma-a-la-coalicion-internacional-para-poner-fin-a-la-violencia-contra-las-mujeres-y-las-ninas-443535?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "ONU adopta resoluciones mexicanas sobre la moratoria de la pena de muerte y sobre el problema mundial de las drogas",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/onu-adopta-resoluciones-mexicanas-sobre-la-moratoria-de-la-pena-de-muerte-y-sobre-el-problema-mundial-de-las-drogas?idiom=es"
+   },
+   {
+    "det": null,
+    "t": "La SRE refrenda su compromiso con las personas mexicanas en contexto de movilidad, en el marco del Día Internacional del Migrante",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/la-sre-refrenda-su-compromiso-con-las-personas-mexicanas-en-contexto-de-movilidad-en-el-marco-del-dia-internacional-del-migrante?idiom=es"
+   }
+  ],
+  "uv": 3,
+  "vistos": [
+   "mexico-brinda-proteccion-consular-a-mas-de-195-mil-personas-mexicanas-en-estados-unidos-en-2026",
+   "sre-y-asf-suscriben-lineas-de-accion-en-materia-de-fiscalizacion-y-rendicion-de-cuentas-443731",
+   "mexico-expresa-indignacion-por-fallecimiento-de-connacional-bajo-custodia-migratoria-en-estados-unidos-y-solicita-investigacion-exhaustiva",
+   "el-gobierno-de-mexico-reconoce-la-decision-de-revisar-la-investigacion-sobre-la-muerte-del-connacional-silverio-villegas-gonzalez",
+   "mexico-refrenda-su-vocacion-solidaria-y-de-cooperacion-internacional-a-15-anos-de-la-amexcid",
+   "celebran-la-secretaria-de-salud-y-el-instituto-de-mexicanas-y-mexicanos-en-el-exterior-la-xxiii-reunion-anual-de-las-ventanillas-de-salud",
+   "mexico-se-suma-a-la-coalicion-internacional-para-poner-fin-a-la-violencia-contra-las-mujeres-y-las-ninas-443535",
+   "onu-adopta-resoluciones-mexicanas-sobre-la-moratoria-de-la-pena-de-muerte-y-sobre-el-problema-mundial-de-las-drogas",
+   "la-sre-refrenda-su-compromiso-con-las-personas-mexicanas-en-contexto-de-movilidad-en-el-marco-del-dia-internacional-del-migrante"
+  ]
+ },
  "_gh": {
   "cf_caido": false,
   "cf_fallos": 0
  },
+ "b82d97caab": {
+  "fallos": 0,
+  "nombre": "Commerce ITA - AD/CVD (antidumping)",
+  "ultimas": [
+   {
+    "det": null,
+    "t": "Certain Railway Tank Cars and Subassemblies Thereof from Mexico Fact Sheet",
+    "ts": null,
+    "u": "https://www.trade.gov/initiation-ad-cvd-investigations-certain-railway-tank-cars-and-subassemblies-thereof-mexico"
+   }
+  ],
+  "uv": 3,
+  "vistos": [
+   "https://www.trade.gov/commerce-initiates-antidumping-duty-and-countervailing-duty-investigations-gas-powered-pressure",
+   "https://www.trade.gov/final-affirmative-determinations-antidumping-duty-investigations-van-type-trailers-and",
+   "https://www.trade.gov/preliminary-affirmative-determinations-countervailing-duty-investigations-welded-stainless-line-and",
+   "https://www.trade.gov/initiation-ad-cvd-investigations-certain-plastic-balloons-peoples-republic-china",
+   "https://www.trade.gov/initiation-ad-cvd-investigations-certain-shopping-carts-and-parts-thereof-peoples-republic-china",
+   "https://www.trade.gov/final-affirmative-determinations-antidumping-duty-and-countervailing-duty-investigations-tin-mill",
+   "https://www.trade.gov/final-affirmative-determinations-antidumping-duty-investigations-fresh-mushrooms-canada",
+   "https://www.trade.gov/preliminary-affirmative-determinations-antidumping-duty-investigations-stationary-and-portable-air",
+   "https://www.trade.gov/preliminary-affirmative-determination-countervailing-duty-investigation-certain-choline-salts",
+   "https://www.trade.gov/commerce-preliminary-antidumping-duty-investigations-tris-hydroxymethyl-aminomethane-peoples",
+   "https://www.trade.gov/initiation-ad-cvd-investigations-certain-railway-tank-cars-and-subassemblies-thereof-mexico"
+  ]
+ },
+ "c71cc0129b": {
+  "fallos": 1,
+  "nombre": "APHIS (USDA) - Anuncios",
+  "vistos": []
+ },
  "d1a910289c": {
   "fallos": 0,
   "nombre": "USTR - Press Releases",
+  "paginas": [
+   "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+   "https://ustr.gov/about/policy-offices/press-office/news",
+   "https://ustr.gov/about-us/policy-offices/press-office/fact-sheets"
+  ],
   "ultimas": [
+   {
+    "det": null,
+    "t": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Jugomex",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-jugomex"
+   },
+   {
+    "det": null,
+    "t": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Javid de Mexico",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-javid-de-mexico"
+   },
+   {
+    "det": null,
+    "t": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/us-colombia-trade-deal-draws-praise-american-farmers-producers-and-manufacturers"
+   },
+   {
+    "det": null,
+    "t": "President Trump Delivers Lasting Wins for American Farmers, Workers, and Businesses at the G20 Leaders’ Summit",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit"
+   },
+   {
+    "det": null,
+    "t": "Ambassador Greer Issues a Statement on Framework for Agreement on Reciprocal Trade with Colombia",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia"
+   },
+   {
+    "det": null,
+    "t": "The United States Calls for a More Member-Driven World Trade Organization to Achieve Meaningful Reform and Secure Lasting Benefits for American Workers",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-calls-more-member-driven-world-trade-organization-achieve-meaningful-reform-and-secure"
+   },
+   {
+    "det": null,
+    "t": "Ambassador Greer Issues Statement on the U.S.-India Bilateral Trade Agreement",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+   },
+   {
+    "det": null,
+    "t": "The United States Leads Group of Trading Partners in Calling for Greater Transparency at the World Trade Organization",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-leads-group-trading-partners-calling-greater-transparency-world-trade-organization"
+   },
+   {
+    "det": null,
+    "t": "USTR Makes Determinations in Section 301 Investigation of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and"
+   },
+   {
+    "det": null,
+    "t": "Op-Ed by Ambassador Jamieson Greer: Why Trump’s targeted tariffs are needed",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/op-ed-ambassador-jamieson-greer-why-trumps-targeted-tariffs-are-needed"
+   },
+   {
+    "det": null,
+    "t": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Hansuh Automotive México",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-hansuh-automotive-mexico"
+   },
+   {
+    "det": null,
+    "t": "On the Road in Massachusetts: Ambassador Greer Tours Robotic Innovation and Manufacturing Hubs and Speaks with Students and Faculty in Cambridge",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/road-massachusetts-ambassador-greer-tours-robotic-innovation-and-manufacturing-hubs-and-speaks"
+   },
+   {
+    "det": null,
+    "t": "American Farmers, Manufacturers, and Producers Praise the Trump Administration’s Proposed Tariff Action to Chart a More Sustainable Course for the World Economy",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action"
+   },
+   {
+    "det": null,
+    "t": "American Farmers and Businesses Applaud President Trump’s Proposed Modifications to the Section 301 Action Regarding Brazil’s Unreasonable Acts, Polices, and Pr",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-and-businesses-applaud-president-trumps-proposed-modifications-section-301-action"
+   },
+   {
+    "det": null,
+    "t": "Ambassador Greer to Travel to Boston to Tour Advanced Robotics Facilities and Meet with Students and Faculty in Cambridge",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-travel-boston-tour-advanced-robotics-facilities-and-meet-students-and-faculty"
+   },
+   {
+    "det": null,
+    "t": "Readout of First Meeting of the Agricultural Working Group Under the Framework of the U.S.-China Board of Trade",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/readout-first-meeting-agricultural-working-group-under-framework-us-china-board-trade"
+   },
+   {
+    "det": null,
+    "t": "USTR Invites Public Comment on Proposed Modifications of the Section 301 Action Regarding Brazil’s Unreasonable Acts, Policies, and Practices",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable"
+   },
+   {
+    "det": null,
+    "t": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+   },
+   {
+    "det": null,
+    "t": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Polygroup Industrias México",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico"
+   },
+   {
+    "det": null,
+    "t": "Ambassador Greer Champions America First Trade Policy in Virtual Remarks for the Responsible Business Alliance’s Annual Conference",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ambassador-greer-champions-america-first-trade-policy-virtual-remarks-responsible-business-alliances"
+   },
    {
     "det": null,
     "t": "Ambassador Greer Pens Letter to the Editor of the Wall Street Journal on how Tariffs are Advancing Americans’ Long-Term Prosperity",
@@ -1596,129 +1876,9 @@
     "t": "United States and Mexico Announce Course of Remediation at Minera Peñasquito",
     "ts": null,
     "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/united-states-and-mexico-announce-course-remediation-minera-penasquito"
-   },
-   {
-    "det": null,
-    "t": "USTR Announces 2026 Award Recipients",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ustr-announces-2026-award-recipients"
-   },
-   {
-    "det": null,
-    "t": "Ambassador Greer Highlights the Success of President Trump’s Trade Program in Fueling America’s Industrial Resurgence While Touring Utah Plants",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ambassador-greer-highlights-success-president-trumps-trade-program-fueling-americas-industrial"
-   },
-   {
-    "det": null,
-    "t": "United States Announces Successful Resolution of Rapid Response Labor Mechanism Matter at Alimentos Grole Facility",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/united-states-announces-successful-resolution-rapid-response-labor-mechanism-matter-alimentos-grole"
-   },
-   {
-    "det": null,
-    "t": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Carolina Performance Fabrics",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/united-states-seeks-mexicos-review-alleged-denial-workers-rights-carolina-performance-fabrics"
-   },
-   {
-    "det": null,
-    "t": "Ambassador Greer to Tour Utah’s Advanced Manufacturing Plants",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ambassador-greer-tour-utahs-advanced-manufacturing-plants"
-   },
-   {
-    "det": null,
-    "t": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at GLM Components Mexico",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/united-states-seeks-mexicos-review-alleged-denial-workers-rights-glm-components-mexico"
-   },
-   {
-    "det": null,
-    "t": "Fourteen Economies Join the United States in Signing a Joint Ministerial Statement to Address Global Excess Capacity and Production in Key Manufacturing Sectors",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/fourteen-economies-join-united-states-signing-joint-ministerial-statement-address-global-excess"
-   },
-   {
-    "det": null,
-    "t": "Ambassador Greer Hosts G20 Trade Ministers in Milwaukee to Showcase the History and Strength of American Manufacturing",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ambassador-greer-hosts-g20-trade-ministers-milwaukee-showcase-history-and-strength-american"
-   },
-   {
-    "det": null,
-    "t": "USTR Seeks Public Comment on the 2027 Joint Review of USMCA",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ustr-seeks-public-comment-2027-joint-review-usmca"
-   },
-   {
-    "det": null,
-    "t": "Ambassador Greer Commends Trade Ministers Signing on to Statement Eliminating Forced Labor in Global Supply Chains",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ambassador-greer-commends-trade-ministers-signing-statement-eliminating-forced-labor-global-supply"
-   },
-   {
-    "det": null,
-    "t": "Ambassador Greer Issues a Statement on G20 Trade Ministers Reaching Consensus on Condemning the Weaponization of Food through Coercive Trade Actions",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ambassador-greer-issues-statement-g20-trade-ministers-reaching-consensus-condemning-weaponization"
-   },
-   {
-    "det": null,
-    "t": "Chair’s Statement of the G20 Trade Ministerial",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/chairs-statement-g20-trade-ministerial"
-   },
-   {
-    "det": null,
-    "t": "United States and Mexico Announce Course of Remediation at Corporación de Occidente Facility",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/united-states-and-mexico-announce-course-remediation-corporacion-de-occidente-facility"
-   },
-   {
-    "det": null,
-    "t": "Ambassador Greer Delivers Opening Remarks at the 2026 G20 Trade Ministerial",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-delivers-opening-remarks-2026-g20-trade-ministerial"
-   },
-   {
-    "det": null,
-    "t": "Ambassador Greer Issues Statement Following the Ministerial Meeting of the Global Forum on Steel Excess Capacity",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-issues-statement-following-ministerial-meeting-global-forum-steel-excess-capacity"
-   },
-   {
-    "det": null,
-    "t": "United States and Mexico Announce Successful Resolution of Rapid Response Labor Mechanism Matter at Akwel Juárez México Facility",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/september/united-states-and-mexico-announce-successful-resolution-rapid-response-labor-mechanism-matter-akwel"
-   },
-   {
-    "det": null,
-    "t": "Ambassador Greer Issues a Statement on Announcement of Recommendations from the U.S.-China Board of Trade",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-issues-statement-announcement-recommendations-us-china-board-trade"
-   },
-   {
-    "det": null,
-    "t": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Yokohama Tire Manufacturing Mexico, S.A. de C.V.",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/september/united-states-seeks-mexicos-review-alleged-denial-workers-rights-yokohama-tire-manufacturing-mexico"
-   },
-   {
-    "det": null,
-    "t": "Ambassador Greer to Travel to Milwaukee, Wisconsin to Host the G20 Trade Ministerial",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-travel-milwaukee-wisconsin-host-g20-trade-ministerial"
-   },
-   {
-    "det": null,
-    "t": "USTR Announces Fiscal Year 2027 WTO Tariff-Rate Quota Allocations for Raw Cane Sugar",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ustr-announces-fiscal-year-2027-wto-tariff-rate-quota-allocations-raw-cane-sugar"
    }
   ],
-  "uv": 2,
+  "uv": 3,
   "vistos": [
    "2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-jugomex",
    "2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-javid-de-mexico",
@@ -1750,6 +1910,13 @@
    "2026/october/ambassador-greer-issues-statement-status-us-eu-detente-following-record-breaking-loan-european",
    "2026/october/united-states-announces-successful-resolution-rapid-response-labor-mechanism-matter-amphenol",
    "2026/october/united-states-and-mexico-announce-course-remediation-minera-penasquito",
+   "2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade",
+   "2026/july/fact-sheet-ustr-section-301-action-response-failure-60-economies-ban-imports-produced-forced-labor",
+   "2026/march/fact-sheet-ustr-initiates-60-section-301-investigations-relating-failures-take-action-forced-labor",
+   "2026/march/fact-sheet-ustr-initiates-section-301-investigations-structural-excess-capacity-and-production",
+   "2026/february/fact-sheet-united-states-and-north-macedonia-reach-framework-agreement-reciprocal-trade",
+   "2026/february/fact-sheet-us-taiwan-agreement-reciprocal-trade",
+   "2026/february/fact-sheet-united-states-and-bangladesh-reach-agreement-reciprocal-trade",
    "2026/october/ustr-announces-2026-award-recipients",
    "2026/october/ambassador-greer-highlights-success-president-trumps-trade-program-fueling-americas-industrial",
    "2026/october/united-states-announces-successful-resolution-rapid-response-labor-mechanism-matter-alimentos-grole",
