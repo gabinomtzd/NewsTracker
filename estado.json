@@ -1035,6 +1035,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1798205456731,
+    "t": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
+    "ts": 1798203600000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/"
+   },
+   {
     "det": 1798154168002,
     "t": "Presidential Message on Christmas",
     "ts": 1798140879000,
@@ -1207,16 +1213,11 @@
     "t": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
     "ts": 1797391242000,
     "u": "https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/"
-   },
-   {
-    "det": 1797378055475,
-    "t": "Defend Our Nation, Protect our Troops, and Secure Our Homeland: The Time to Reauthorize FISA Section 702 Is Now",
-    "ts": 1797376639000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995",
    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
