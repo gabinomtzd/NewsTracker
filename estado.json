@@ -36,6 +36,12 @@
   "nombre": "SHCP - Prensa",
   "ultimas": [
    {
+    "det": 1798322462440,
+    "t": "Comunicado No. 110 México ratifica su grado de inversión y mantiene finanzas públicas sostenibles",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/comunicado-no-110?idiom=es"
+   },
+   {
     "det": 1798154173493,
     "t": "Comunicado No. 109 El Gobierno de México coordina acciones para normalizar el abasto y estabilizar los precios de productos agrícolas",
     "ts": null,
@@ -170,6 +176,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "comunicado-no-110",
    "comunicado-no-109-el-gobierno-de-mexico-coordina-acciones-para-normalizar-el-abasto-y-estabilizar-los-precios-de-productos-agricolas",
    "el-consejo-de-estabilidad-del-stabilidad-del-sistema-financiero-actualiza-su-balance-de-riesgos",
    "nota-informativa-443603",
