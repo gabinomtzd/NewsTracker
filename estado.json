@@ -1659,6 +1659,12 @@
   "nombre": "SRE - Prensa",
   "ultimas": [
    {
+    "det": 1798387262147,
+    "t": "México reafirma su compromiso con la soberanía de Cuba y la paz en América Latina y el Caribe",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/mexico-reafirma-su-compromiso-con-la-soberania-de-cuba-y-la-paz-en-america-latina-y-el-caribe?idiom=es"
+   },
+   {
     "det": null,
     "t": "México brinda protección consular a más de 195 mil personas mexicanas en Estados Unidos en 2026",
     "ts": null,
@@ -1715,6 +1721,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "mexico-reafirma-su-compromiso-con-la-soberania-de-cuba-y-la-paz-en-america-latina-y-el-caribe",
    "mexico-brinda-proteccion-consular-a-mas-de-195-mil-personas-mexicanas-en-estados-unidos-en-2026",
    "sre-y-asf-suscriben-lineas-de-accion-en-materia-de-fiscalizacion-y-rendicion-de-cuentas-443731",
    "mexico-expresa-indignacion-por-fallecimiento-de-connacional-bajo-custodia-migratoria-en-estados-unidos-y-solicita-investigacion-exhaustiva",
