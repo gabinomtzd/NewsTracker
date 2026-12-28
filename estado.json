@@ -1057,6 +1057,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1798502178953,
+    "t": "Presidential Message on National Pledge of Allegiance Day",
+    "ts": 1798500899000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c/"
+   },
+   {
     "det": null,
     "t": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
     "ts": 1798484073000,
@@ -1229,16 +1235,11 @@
     "t": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
     "ts": 1797523325000,
     "u": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/"
-   },
-   {
-    "det": 1797487259105,
-    "t": "Congressional Bill H.R. 185 Vetoed",
-    "ts": 1797483516000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law",
