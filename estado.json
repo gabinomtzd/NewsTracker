@@ -202,7 +202,7 @@
   ]
  },
  "17697cdd26": {
-  "fallos": 0,
+  "fallos": 1,
   "nombre": "USDA - Latest News",
   "ultimas": [
    {
@@ -1679,6 +1679,12 @@
   "nombre": "SRE - Prensa",
   "ultimas": [
    {
+    "det": 1798498861810,
+    "t": "Declaración conjunta de México, Brasil y Canadá sobre la situación en Cuba",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/declaracion-conjunta-de-mexico-brasil-y-canada-sobre-la-situacion-en-cuba?idiom=es"
+   },
+   {
     "det": 1798455664887,
     "t": "México rechaza el uso de la fuerza contra Cuba y llama al cese inmediato de las acciones militares",
     "ts": null,
@@ -1747,6 +1753,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "declaracion-conjunta-de-mexico-brasil-y-canada-sobre-la-situacion-en-cuba",
    "mexico-rechaza-el-uso-de-la-fuerza-contra-cuba-y-llama-al-cese-inmediato-de-las-acciones-militares",
    "mexico-reafirma-su-compromiso-con-la-soberania-de-cuba-y-la-paz-en-america-latina-y-el-caribe",
    "mexico-brinda-proteccion-consular-a-mas-de-195-mil-personas-mexicanas-en-estados-unidos-en-2026",
