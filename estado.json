@@ -1042,6 +1042,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": null,
+    "t": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
+    "ts": 1798484073000,
+    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/"
+   },
+   {
     "det": 1798478460844,
     "t": "President Trump Delivers for Our Nation’s Heroes By Signing The Historic Take Care of America’s Veteran’s Act",
     "ts": 1798478357000,
@@ -1214,16 +1220,11 @@
     "t": "Congressional Bill H.R. 185 Vetoed",
     "ts": 1797483516000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
-   },
-   {
-    "det": null,
-    "t": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE",
-    "ts": 1797461628000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law",
@@ -1254,7 +1255,6 @@
    "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed",
    "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade",
-   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland",
    "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami",
    "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool",
    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law",
