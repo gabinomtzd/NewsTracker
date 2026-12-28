@@ -860,6 +860,12 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1798487759589,
+    "t": "Reconoce FAO proyecto para fortalecer vigilancia de la RAM",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/reconoce-fao-proyecto-para-fortalecer-vigilancia-de-la-ram?idiom=es"
+   },
+   {
     "det": 1798154171736,
     "t": "Retiramos cuarentena por influenza aviar en ocho municipios de Yucatán",
     "ts": null,
@@ -994,6 +1000,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "reconoce-fao-proyecto-para-fortalecer-vigilancia-de-la-ram",
    "retiramos-cuarentena-por-influenza-aviar-en-ocho-municipios-de-yucatan",
    "gestion-de-datos-y-el-uso-de-tecnologia-contra-el-gbg",
    "capacitamos-a-mas-de-250-personas-para-fortalecer-sanidad-e-inocuidad-del-aguacate",
