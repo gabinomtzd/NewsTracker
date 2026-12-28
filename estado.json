@@ -861,6 +861,12 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1798497683364,
+    "t": "Opera al 100% sistema de filtración de olores en planta GBG de Chiapas",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/opera-al-100-sistema-de-filtracion-de-olores-en-planta-gbg-de-chiapas?idiom=es"
+   },
+   {
     "det": 1798487759589,
     "t": "Reconoce FAO proyecto para fortalecer vigilancia de la RAM",
     "ts": null,
@@ -1001,6 +1007,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "opera-al-100-sistema-de-filtracion-de-olores-en-planta-gbg-de-chiapas",
    "reconoce-fao-proyecto-para-fortalecer-vigilancia-de-la-ram",
    "retiramos-cuarentena-por-influenza-aviar-en-ocho-municipios-de-yucatan",
    "gestion-de-datos-y-el-uso-de-tecnologia-contra-el-gbg",
