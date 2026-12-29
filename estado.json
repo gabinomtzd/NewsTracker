@@ -1043,7 +1043,6 @@
   "ultimas": [],
   "uv": 3,
   "vistos": [
-   "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam",
    "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
    "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
    "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
@@ -1054,6 +1053,7 @@
    "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
    "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
    "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
+   "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam",
    "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile"
   ]
  },
@@ -1061,6 +1061,12 @@
   "fallos": 0,
   "nombre": "Casa Blanca - News",
   "ultimas": [
+   {
+    "det": 1798584972163,
+    "t": "White House Christmas 2026: Volunteer Decorators and Performers",
+    "ts": 1798584095000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers/"
+   },
    {
     "det": null,
     "t": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland",
@@ -1234,16 +1240,11 @@
     "t": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
     "ts": 1797542236000,
     "u": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/"
-   },
-   {
-    "det": 1797607874254,
-    "t": "Presidential Message on Wright Brothers Day",
-    "ts": 1797526800000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers",
    "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland",
