@@ -628,6 +628,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1798554657978,
+    "t": "Treasury, IRS Issue Proposed Regulations on New Reporting for Fiscal Sponsorship Arrangements",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0722/"
+   },
+   {
     "det": 1798050661715,
     "t": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
     "ts": null,
@@ -800,16 +806,11 @@
     "t": "Treasury International Capital Data for September",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0693/"
-   },
-   {
-    "det": 1795024858466,
-    "t": "Operation Economic Outcast Targets Iran’s Proxy Networks",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0692/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "sb0722",
    "sb0721",
    "sb0720",
    "sb0719",
