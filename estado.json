@@ -202,7 +202,7 @@
   ]
  },
  "17697cdd26": {
-  "fallos": 1,
+  "fallos": 0,
   "nombre": "USDA - Latest News",
   "ultimas": [
    {
@@ -1684,6 +1684,12 @@
   "nombre": "SRE - Prensa",
   "ultimas": [
    {
+    "det": 1798572367065,
+    "t": "México llama ante el Consejo de Seguridad de la ONU a poner fin al embargo contra Cuba y ofrece facilitar el diálogo internacional",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/mexico-llama-ante-el-consejo-de-seguridad-de-la-onu-a-poner-fin-al-embargo-contra-cuba-y-ofrece-facilitar-el-dialogo-internacional?idiom=es"
+   },
+   {
     "det": 1798498861810,
     "t": "Declaración conjunta de México, Brasil y Canadá sobre la situación en Cuba",
     "ts": null,
@@ -1758,6 +1764,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "mexico-llama-ante-el-consejo-de-seguridad-de-la-onu-a-poner-fin-al-embargo-contra-cuba-y-ofrece-facilitar-el-dialogo-internacional",
    "declaracion-conjunta-de-mexico-brasil-y-canada-sobre-la-situacion-en-cuba",
    "mexico-rechaza-el-uso-de-la-fuerza-contra-cuba-y-llama-al-cese-inmediato-de-las-acciones-militares",
    "mexico-reafirma-su-compromiso-con-la-soberania-de-cuba-y-la-paz-en-america-latina-y-el-caribe",
