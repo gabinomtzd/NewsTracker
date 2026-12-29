@@ -1060,12 +1060,6 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
-    "det": 1798563074769,
-    "t": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland",
-    "ts": 1798562024000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/"
-   },
-   {
     "det": 1798502178953,
     "t": "Presidential Message on National Pledge of Allegiance Day",
     "ts": 1798500899000,
@@ -1238,11 +1232,16 @@
     "t": "Presidential Message on Wright Brothers Day",
     "ts": 1797526800000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/"
+   },
+   {
+    "det": null,
+    "t": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
+    "ts": 1797523325000,
+    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/"
    }
   ],
   "uv": 3,
   "vistos": [
-   "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act",
@@ -1273,6 +1272,7 @@
    "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2",
    "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights",
+   "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland",
    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed",
    "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade",
    "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami",
