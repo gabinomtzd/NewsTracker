@@ -209,7 +209,7 @@
   ]
  },
  "17697cdd26": {
-  "fallos": 0,
+  "fallos": 1,
   "nombre": "USDA - Latest News",
   "ultimas": [
    {
@@ -1091,6 +1091,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1798671659898,
+    "t": "President Trump Signed 65 Congressional Bills Into Law",
+    "ts": 1798671391000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+   },
+   {
     "det": null,
     "t": "President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes",
     "ts": 1798662380000,
@@ -1263,16 +1269,11 @@
     "t": "Trump Administration Ends the Refugee Status of Somali Nationals",
     "ts": 1797711063000,
     "u": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/"
-   },
-   {
-    "det": null,
-    "t": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
-    "ts": 1797646338000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law",
    "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes",
    "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba",
    "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba",
