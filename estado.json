@@ -1687,6 +1687,12 @@
   "nombre": "SRE - Prensa",
   "ultimas": [
    {
+    "det": 1798590966580,
+    "t": "México mantiene gestiones ante Rusia y Ucrania para localizar, proteger y facilitar el retorno de personas mexicanas",
+    "ts": null,
+    "u": "https://www.gob.mx/sre/prensa/mexico-mantiene-gestiones-ante-rusia-y-ucrania-para-localizar-proteger-y-facilitar-el-retorno-de-personas-mexicanas-444126?idiom=es"
+   },
+   {
     "det": 1798572367065,
     "t": "México llama ante el Consejo de Seguridad de la ONU a poner fin al embargo contra Cuba y ofrece facilitar el diálogo internacional",
     "ts": null,
@@ -1767,6 +1773,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "mexico-mantiene-gestiones-ante-rusia-y-ucrania-para-localizar-proteger-y-facilitar-el-retorno-de-personas-mexicanas-444126",
    "mexico-llama-ante-el-consejo-de-seguridad-de-la-onu-a-poner-fin-al-embargo-contra-cuba-y-ofrece-facilitar-el-dialogo-internacional",
    "declaracion-conjunta-de-mexico-brasil-y-canada-sobre-la-situacion-en-cuba",
    "mexico-rechaza-el-uso-de-la-fuerza-contra-cuba-y-llama-al-cese-inmediato-de-las-acciones-militares",
