@@ -1066,6 +1066,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1798656061633,
+    "t": "Joint Declaration by the Shield of the Americas on Cuba",
+    "ts": 1798654697000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/"
+   },
+   {
     "det": 1798641059557,
     "t": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
     "ts": 1798605000000,
@@ -1238,16 +1244,11 @@
     "t": "25 America First Wins This Week",
     "ts": 1797635483000,
     "u": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/"
-   },
-   {
-    "det": 1797623160588,
-    "t": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
-    "ts": 1797622783000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba",
    "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba",
    "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers",
    "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland",
