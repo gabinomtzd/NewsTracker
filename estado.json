@@ -36,6 +36,12 @@
   "nombre": "SHCP - Prensa",
   "ultimas": [
    {
+    "det": 1798668064010,
+    "t": "Comunicado No. 111 Finanzas públicas y deuda pública a noviembre de 2026",
+    "ts": null,
+    "u": "https://www.gob.mx/shcp/prensa/comunicado-no-111-finanzas-publicas-y-deuda-publica-a-noviembre-de-2026?idiom=es"
+   },
+   {
     "det": 1798322462440,
     "t": "Comunicado No. 110 México ratifica su grado de inversión y mantiene finanzas públicas sostenibles",
     "ts": null,
@@ -176,6 +182,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "comunicado-no-111-finanzas-publicas-y-deuda-publica-a-noviembre-de-2026",
    "comunicado-no-110",
    "comunicado-no-109-el-gobierno-de-mexico-coordina-acciones-para-normalizar-el-abasto-y-estabilizar-los-precios-de-productos-agricolas",
    "el-consejo-de-estabilidad-del-stabilidad-del-sistema-financiero-actualiza-su-balance-de-riesgos",
@@ -1057,7 +1064,6 @@
   "ultimas": [],
   "uv": 3,
   "vistos": [
-   "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance",
    "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam",
    "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
    "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
@@ -1068,6 +1074,7 @@
    "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
    "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
    "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
+   "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance",
    "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
    "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile"
   ]
