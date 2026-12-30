@@ -879,6 +879,12 @@
   "nombre": "SENASICA - Comunicados",
   "ultimas": [
    {
+    "det": 1798668364152,
+    "t": "Senasica refuerza vigilancia tras caso de GBG en Mexicali",
+    "ts": null,
+    "u": "https://www.gob.mx/senasica/es/articulos/senasica-refuerza-vigilancia-tras-caso-de-gbg-en-mexicali-444162?idiom=es"
+   },
+   {
     "det": 1798658488925,
     "t": "Ingresa el CNRIBA a Red Interamericana de Laboratorios",
     "ts": null,
@@ -1031,6 +1037,7 @@
   ],
   "uv": 3,
   "vistos": [
+   "senasica-refuerza-vigilancia-tras-caso-de-gbg-en-mexicali-444162",
    "ingresa-el-cnriba-a-red-interamericana-de-laboratorios",
    "opera-al-100-sistema-de-filtracion-de-olores-en-planta-gbg-de-chiapas",
    "reconoce-fao-proyecto-para-fortalecer-vigilancia-de-la-ram",
