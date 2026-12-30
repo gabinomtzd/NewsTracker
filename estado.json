@@ -338,7 +338,7 @@
   ]
  },
  "271967b1a6": {
-  "fallos": 1,
+  "fallos": 0,
   "nombre": "USITC - News Releases",
   "ultimas": [
    {
@@ -1063,6 +1063,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1798641059557,
+    "t": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
+    "ts": 1798605000000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/"
+   },
+   {
     "det": null,
     "t": "White House Christmas 2026: Volunteer Decorators and Performers",
     "ts": 1798584095000,
@@ -1235,16 +1241,11 @@
     "t": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
     "ts": 1797622783000,
     "u": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/"
-   },
-   {
-    "det": 1797543960078,
-    "t": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
-    "ts": 1797542236000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba",
    "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers",
    "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c",
