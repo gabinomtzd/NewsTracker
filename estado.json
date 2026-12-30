@@ -338,7 +338,7 @@
   ]
  },
  "271967b1a6": {
-  "fallos": 0,
+  "fallos": 1,
   "nombre": "USITC - News Releases",
   "ultimas": [
    {
@@ -631,6 +631,12 @@
   "nombre": "Treasury - Press Releases",
   "ultimas": [
    {
+    "det": 1798639283206,
+    "t": "Treasury Delivers Under President Trump",
+    "ts": null,
+    "u": "https://home.treasury.gov/news/press-releases/sb0723/"
+   },
+   {
     "det": 1798554657978,
     "t": "Treasury, IRS Issue Proposed Regulations on New Reporting for Fiscal Sponsorship Arrangements",
     "ts": null,
@@ -803,16 +809,11 @@
     "t": "Treasury’s Office of Cybersecurity and Critical Infrastructure Protection Issues Annual Consumer Advisory on Holiday Scams",
     "ts": null,
     "u": "https://home.treasury.gov/news/press-releases/sb0694/"
-   },
-   {
-    "det": 1795035957669,
-    "t": "Treasury International Capital Data for September",
-    "ts": null,
-    "u": "https://home.treasury.gov/news/press-releases/sb0693/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "sb0723",
    "sb0722",
    "sb0721",
    "sb0720",
