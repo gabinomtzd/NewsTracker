@@ -1076,12 +1076,6 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
-    "det": 1798663256669,
-    "t": "President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes",
-    "ts": 1798662380000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
-   },
-   {
     "det": 1798656061633,
     "t": "Joint Declaration by the Shield of the Americas on Cuba",
     "ts": 1798654697000,
@@ -1254,11 +1248,16 @@
     "t": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
     "ts": 1797646338000,
     "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/"
+   },
+   {
+    "det": null,
+    "t": "25 America First Wins This Week",
+    "ts": 1797635483000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/"
    }
   ],
   "uv": 3,
   "vistos": [
-   "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes",
    "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba",
    "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba",
    "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers",
@@ -1289,6 +1288,7 @@
    "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals",
    "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week",
+   "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes",
    "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals",
    "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more",
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2",
