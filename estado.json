@@ -1092,6 +1092,24 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1798685760516,
+    "t": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+    "ts": 1798684967000,
+    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+   },
+   {
+    "det": 1798685759516,
+    "t": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+    "ts": 1798684741000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+   },
+   {
+    "det": 1798685758516,
+    "t": "Addressing Threats to the United States Posed by the Situation in Somalia",
+    "ts": 1798684596000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
+   },
+   {
     "det": null,
     "t": "Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia",
     "ts": 1798683335000,
@@ -1252,28 +1270,13 @@
     "t": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
     "ts": 1797888560000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/"
-   },
-   {
-    "det": 1797885962583,
-    "t": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children’s Accounts TODAY!",
-    "ts": 1797885005000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/"
-   },
-   {
-    "det": 1797818462635,
-    "t": "Presidential Message on the Seventh Birthday of the United States Space Force",
-    "ts": 1797817366000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/"
-   },
-   {
-    "det": 1797807669534,
-    "t": "President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories",
-    "ts": 1797804783000,
-    "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry",
+   "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+   "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia",
    "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law",
    "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes",
