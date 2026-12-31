@@ -1071,6 +1071,7 @@
   "ultimas": [],
   "uv": 3,
   "vistos": [
+   "https://www.energy.gov/articles/energy-secretary-issues-emergency-order-strengthen-grid-reliability-us-virgin-islands",
    "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance",
    "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam",
    "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
@@ -1081,7 +1082,6 @@
    "https://www.energy.gov/articles/energy-department-awards-70-million-rebuild-americas-critical-minerals-workforce",
    "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
    "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
-   "https://www.energy.gov/articles/energy-secretary-issues-emergency-order-strengthen-grid-reliability-us-virgin-islands",
    "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
    "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
    "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile"
@@ -1091,12 +1091,6 @@
   "fallos": 0,
   "nombre": "Casa Blanca - News",
   "ultimas": [
-   {
-    "det": 1798683960667,
-    "t": "Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia",
-    "ts": 1798683335000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/"
-   },
    {
     "det": null,
     "t": "President Trump Signed 65 Congressional Bills Into Law",
@@ -1270,11 +1264,16 @@
     "t": "President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories",
     "ts": 1797804783000,
     "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/"
+   },
+   {
+    "det": null,
+    "t": "Trump Administration Ends the Refugee Status of Somali Nationals",
+    "ts": 1797711063000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/"
    }
   ],
   "uv": 3,
   "vistos": [
-   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia",
    "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law",
    "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes",
    "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba",
@@ -1305,6 +1304,7 @@
    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force",
    "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories",
    "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals",
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals",
    "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week",
    "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals",
