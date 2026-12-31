@@ -1092,6 +1092,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1798747860610,
+    "t": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores",
+    "ts": 1798747231000,
+    "u": "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/"
+   },
+   {
     "det": 1798731057059,
     "t": "President Trump Signed 7 Congressional Bills Into Law",
     "ts": 1798729250000,
@@ -1264,16 +1270,11 @@
     "t": "Fact Sheet: President Donald J. Trump Signs the Farm Bill into Law",
     "ts": 1798063471000,
     "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"
-   },
-   {
-    "det": null,
-    "t": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
-    "ts": 1797890400000,
-    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores",
    "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law",
    "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry",
@@ -1472,8 +1473,7 @@
    "https://www.whitehouse.gov/briefings-statements/2026/10/presidential-message-on-reformation-day",
    "https://www.whitehouse.gov/releases/2026/10/what-they-are-saying-president-trump-puts-americas-fishermen-first-and-secures-american-seafood-dominance",
    "https://www.whitehouse.gov/releases/2026/10/president-trump-unleashes-the-american-economy-gdp-surges-as-investment-hits-multi-year-high",
-   "https://www.whitehouse.gov/releases/2026/10/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-finland-regarding-the-technology-prosperity-deal",
-   "https://www.whitehouse.gov/releases/2026/10/president-trump-put-money-back-in-your-pockets-radical-democrats-want-it-back-and-more"
+   "https://www.whitehouse.gov/releases/2026/10/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-finland-regarding-the-technology-prosperity-deal"
   ]
  },
  "95180fe28d": {
