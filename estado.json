@@ -209,7 +209,7 @@
   ]
  },
  "17697cdd26": {
-  "fallos": 2,
+  "fallos": 0,
   "nombre": "USDA - Latest News",
   "ultimas": [
    {
@@ -1882,6 +1882,12 @@
   "ultimas": [
    {
     "det": null,
+    "t": "Year Two of Trade Wins: President Trump Delivers Historic Trade Deals and Results for American Farmers, Workers, and Manufacturers in 2026",
+    "ts": null,
+    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/year-two-trade-wins-president-trump-delivers-historic-trade-deals-and-results-american-farmers"
+   },
+   {
+    "det": null,
     "t": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Jugomex",
     "ts": null,
     "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-jugomex"
@@ -2053,16 +2059,11 @@
     "t": "United States Announces Successful Resolution of Rapid Response Labor Mechanism Matter at Amphenol Optimize",
     "ts": null,
     "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/united-states-announces-successful-resolution-rapid-response-labor-mechanism-matter-amphenol"
-   },
-   {
-    "det": null,
-    "t": "United States and Mexico Announce Course of Remediation at Minera Peñasquito",
-    "ts": null,
-    "u": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/united-states-and-mexico-announce-course-remediation-minera-penasquito"
    }
   ],
   "uv": 3,
   "vistos": [
+   "2026/december/year-two-trade-wins-president-trump-delivers-historic-trade-deals-and-results-american-farmers",
    "2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-jugomex",
    "2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-javid-de-mexico",
    "2026/december/us-colombia-trade-deal-draws-praise-american-farmers-producers-and-manufacturers",
@@ -2092,8 +2093,6 @@
    "2026/october/america-first-seafood-strategy-charts-course-restoring-us-seafood-dominance",
    "2026/october/ambassador-greer-issues-statement-status-us-eu-detente-following-record-breaking-loan-european",
    "2026/october/united-states-announces-successful-resolution-rapid-response-labor-mechanism-matter-amphenol",
-   "2026/october/united-states-and-mexico-announce-course-remediation-minera-penasquito",
-   "2026/december/year-two-trade-wins-president-trump-delivers-historic-trade-deals-and-results-american-farmers",
    "2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade",
    "2026/july/fact-sheet-ustr-section-301-action-response-failure-60-economies-ban-imports-produced-forced-labor",
    "2026/march/fact-sheet-ustr-initiates-60-section-301-investigations-relating-failures-take-action-forced-labor",
@@ -2101,6 +2100,7 @@
    "2026/february/fact-sheet-united-states-and-north-macedonia-reach-framework-agreement-reciprocal-trade",
    "2026/february/fact-sheet-us-taiwan-agreement-reciprocal-trade",
    "2026/february/fact-sheet-united-states-and-bangladesh-reach-agreement-reciprocal-trade",
+   "2026/october/united-states-and-mexico-announce-course-remediation-minera-penasquito",
    "2026/october/ustr-announces-2026-award-recipients",
    "2026/october/ambassador-greer-highlights-success-president-trumps-trade-program-fueling-americas-industrial",
    "2026/october/united-states-announces-successful-resolution-rapid-response-labor-mechanism-matter-alimentos-grole",
