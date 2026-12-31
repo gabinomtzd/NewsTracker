@@ -1476,6 +1476,18 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1798684862669,
+    "t": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+    "ts": 1798684741000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+   },
+   {
+    "det": 1798684861669,
+    "t": "Addressing Threats to the United States Posed by the Situation in Somalia",
+    "ts": 1798684596000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
+   },
+   {
     "det": 1798654861324,
     "t": "Joint Declaration by the Shield of the Americas on Cuba",
     "ts": 1798654697000,
@@ -1642,22 +1654,12 @@
     "t": "Nominations and Withdrawals Sent to the Senate",
     "ts": 1794264809000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-ba2b/"
-   },
-   {
-    "det": null,
-    "t": "ESTABLISHMENT OF THE OVAL OFFICE NATIONAL MONUMENT",
-    "ts": 1793919116000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/11/establishment-of-the-oval-office-national-monument/"
-   },
-   {
-    "det": null,
-    "t": "ANTI-COMMUNISM WEEK, 2026",
-    "ts": 1793745149000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/11/anti-communism-week-2026/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+   "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia",
    "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba",
    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
    "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research",
