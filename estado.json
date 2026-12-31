@@ -1092,6 +1092,18 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1798752661859,
+    "t": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing",
+    "ts": 1798752349000,
+    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/"
+   },
+   {
+    "det": 1798752660859,
+    "t": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States",
+    "ts": 1798752151000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/"
+   },
+   {
     "det": null,
     "t": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores",
     "ts": 1798747231000,
@@ -1183,7 +1195,7 @@
    },
    {
     "det": 1798478460844,
-    "t": "President Trump Delivers for Our Nation’s Heroes By Signing The Historic Take Care of America’s Veteran’s Act",
+    "t": "President Trump Delivers for Our Nation’s Heroes by Signing the Historic Take Care of America’s Veterans Act",
     "ts": 1798478357000,
     "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/"
    },
@@ -1258,22 +1270,12 @@
     "t": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture",
     "ts": 1798063885000,
     "u": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/"
-   },
-   {
-    "det": 1798064461512,
-    "t": "Fact Sheet: President Donald J. Trump Protects the Integrity of the Supplemental Nutrition Assistance Program",
-    "ts": 1798063617000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/"
-   },
-   {
-    "det": 1798064460512,
-    "t": "Fact Sheet: President Donald J. Trump Signs the Farm Bill into Law",
-    "ts": 1798063471000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing",
+   "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states",
    "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores",
    "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law",
    "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes",
@@ -1471,9 +1473,7 @@
    "https://www.whitehouse.gov/releases/2026/11/president-trumps-second-term-promises-made-promises-kept-results-delivered",
    "https://www.whitehouse.gov/briefings-statements/2026/11/presidential-message-on-all-saints-day-3b81",
    "https://www.whitehouse.gov/briefings-statements/2026/10/presidential-message-on-reformation-day",
-   "https://www.whitehouse.gov/releases/2026/10/what-they-are-saying-president-trump-puts-americas-fishermen-first-and-secures-american-seafood-dominance",
-   "https://www.whitehouse.gov/releases/2026/10/president-trump-unleashes-the-american-economy-gdp-surges-as-investment-hits-multi-year-high",
-   "https://www.whitehouse.gov/releases/2026/10/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-finland-regarding-the-technology-prosperity-deal"
+   "https://www.whitehouse.gov/releases/2026/10/what-they-are-saying-president-trump-puts-americas-fishermen-first-and-secures-american-seafood-dominance"
   ]
  },
  "95180fe28d": {
