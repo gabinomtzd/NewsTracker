@@ -209,7 +209,7 @@
   ]
  },
  "17697cdd26": {
-  "fallos": 1,
+  "fallos": 0,
   "nombre": "USDA - Latest News",
   "ultimas": [
    {
@@ -1481,6 +1481,12 @@
   "nombre": "Casa Blanca - Presidential Actions",
   "ultimas": [
    {
+    "det": 1798751785127,
+    "t": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+    "ts": 1798751699000,
+    "u": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/"
+   },
+   {
     "det": 1798689659163,
     "t": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
     "ts": 1798686993000,
@@ -1653,16 +1659,11 @@
     "t": "VETERANS DAY, 2026",
     "ts": 1794345135000,
     "u": "https://www.whitehouse.gov/presidential-actions/2026/11/veterans-day-2026/"
-   },
-   {
-    "det": null,
-    "t": "Presidential Determination Concerning Wildfire Suppression Activities in the United States",
-    "ts": 1794345067000,
-    "u": "https://www.whitehouse.gov/presidential-actions/2026/11/presidential-determination-concerning-wildfire-suppression-activities-in-the-united-states/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states",
    "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes",
    "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
    "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia",
