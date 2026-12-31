@@ -1092,6 +1092,12 @@
   "nombre": "Casa Blanca - News",
   "ultimas": [
    {
+    "det": 1798731057059,
+    "t": "President Trump Signed 7 Congressional Bills Into Law",
+    "ts": 1798729250000,
+    "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+   },
+   {
     "det": 1798689657763,
     "t": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
     "ts": 1798686993000,
@@ -1264,16 +1270,11 @@
     "t": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
     "ts": 1797890400000,
     "u": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/"
-   },
-   {
-    "det": 1797970280016,
-    "t": "Fact Sheet: President Donald J. Trump Adjusts Imports of Anthracite Coal into the United States",
-    "ts": 1797889740000,
-    "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-adjusts-imports-of-anthracite-coal-into-the-united-states/"
    }
   ],
   "uv": 3,
   "vistos": [
+   "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law",
    "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes",
    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry",
    "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
